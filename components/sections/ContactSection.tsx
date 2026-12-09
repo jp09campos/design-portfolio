@@ -1,6 +1,6 @@
 'use client'
 
-import { useRef } from 'react'
+import { useRef, useState } from 'react'
 import Link from 'next/link'
 import { motion, useInView } from 'framer-motion'
 import { SOCIAL_LINKS } from '@/lib/data'
@@ -8,6 +8,8 @@ import { SOCIAL_LINKS } from '@/lib/data'
 const EASE = [0.16, 1, 0.3, 1] as const
 
 export default function ContactSection() {
+  const [copied,setCopied] = useState(false)
+  const [copyError,setCopyError] = useState(false)
   const ref = useRef<HTMLElement>(null)
   const inView = useInView(ref, { once: true, margin: '-80px' })
 
@@ -58,7 +60,7 @@ export default function ContactSection() {
                 Send an email
               </Link>
               <Link
-                href="https://www.linkedin.com/in/jos%C3%A9-pablo-campos-sequeira-b0a9b11bb/"
+                href="https://www.linkedin.com/in/jose-pablo-campos-sequeira-b0a9b11bb/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-[13px] font-medium text-white/60 border border-white/20 px-6 py-3 rounded-full tracking-wide hover:text-white hover:border-white/40 transition-all duration-200 text-center"
@@ -86,6 +88,7 @@ export default function ContactSection() {
               </Link>
             </div>
 
+            <button type="button" className="self-start rounded-full border border-white/30 px-4 py-2 text-sm hover:bg-white/10" onClick={async()=>{try{await navigator.clipboard.writeText('j.p11sequeira@gmail.com');setCopied(true);setCopyError(false)}catch{setCopyError(true)}}}>Copy email</button><p role="status" className="text-sm text-white/80">{copied?'Email copied':copyError?'Please select and copy the email above.':''}</p>
             {/* Location */}
             <div className="border-b border-white/[0.07] pb-6">
               <p className="text-[11px] tracking-[0.16em] uppercase text-white/20 mb-2">Location</p>
