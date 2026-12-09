@@ -142,13 +142,13 @@ export default function CECOAppCaseStudy() {
         </motion.div>
       </section><section id="case-summary" className="editorial-summary max-w-7xl mx-auto px-6 py-12"><p className="text-xs uppercase tracking-widest text-sky-300">Executive summary · Master’s capstone · Product Design</p><h2 className="font-display text-3xl md:text-4xl font-bold mt-4 mb-8">Design around shopping behavior, not the web taxonomy</h2><div className="grid md:grid-cols-3 gap-6"><article className="border-t border-white/20 pt-4"><h3 className="text-sm font-semibold text-sky-300 mb-3">Challenge</h3><p className="text-white/85 leading-relaxed">A dedicated mobile experience needed to support discovery, purchase and post-purchase needs.</p></article><article className="border-t border-white/20 pt-4"><h3 className="text-sm font-semibold text-sky-300 mb-3">Design response</h3><p className="text-white/85 leading-relaxed">Card sorting informed navigation; three profiles and Atomic Design guided reusable patterns.</p></article><article className="border-t border-white/20 pt-4"><h3 className="text-sm font-semibold text-sky-300 mb-3">Evidence & status</h3><p className="text-white/85 leading-relaxed">31 card-sort participants (16 complete), seven usability testers; academic prototype.</p></article></div></section>
 
-      <section id="overview" aria-label="Case study overview" className="max-w-7xl mx-auto px-6 py-12 border-t border-white/10">
+      <details className="editorial-detail" id="overview"><summary>Role, scope and project status</summary><section aria-label="Case study overview" className="max-w-7xl mx-auto px-6 py-12 border-t border-white/10">
         <div className="grid gap-6 md:grid-cols-3">
           <div className="rounded-2xl border border-white/10 p-5"><h2 className="text-xs uppercase tracking-widest text-white/60 mb-3">My role</h2><p className="text-sm leading-relaxed text-white/80">Master’s capstone · UX/Product Design</p></div>
           <div className="rounded-2xl border border-white/10 p-5"><h2 className="text-xs uppercase tracking-widest text-white/60 mb-3">Design scope</h2><p className="text-sm leading-relaxed text-white/80">Research, information architecture, Atomic Design and interactive prototyping</p></div>
           <div className="rounded-2xl border border-white/10 p-5"><h2 className="text-xs uppercase tracking-widest text-white/60 mb-3">Evidence & status</h2><p className="text-sm leading-relaxed text-white/80">31 card sorting participants (16 complete responses), 45 cards and four tested journeys. Academic prototype, not a commercial launch.</p></div>
         </div>
-      </section>
+      </section></details>
 <section id="decisions" aria-label="Design rationale" className="max-w-7xl mx-auto px-6 py-16 border-t border-white/10"><p className="text-xs uppercase tracking-widest text-sky-300 mb-4">Decision rationale</p><h2 className="font-display text-3xl md:text-4xl font-bold mb-8">Why this direction matters</h2><div className="grid md:grid-cols-2 gap-5">{[["Rebuild navigation around research","The documented alternative was to mirror the existing web taxonomy. Open card sorting (31 participants, 16 complete responses, 45 cards) informed a dedicated mobile information architecture instead.","The trade-off was additional design effort versus reusing the existing structure. The evidence supports the prototype direction, not a measured commercial conversion increase."],["Balance distinct shopping needs through reusable patterns","The three profiles prioritize speed, technical comparison and accessible navigation differently. Atomic Design organizes the interface from atoms through pages to support consistency across those journeys.","Seven usability participants informed prototype refinement; this is formative evidence rather than proof of population-wide usability."]].map(([title,reason,trade])=><article key={title} className="rounded-2xl border border-white/15 p-6 md:p-8"><h3 className="text-xl font-semibold mb-4">{title}</h3><p className="text-white/80 leading-relaxed">{reason}</p><p className="mt-5 pt-5 border-t border-white/10 text-sm text-white/70 leading-relaxed"><strong className="text-white">Trade-off &amp; evidence: </strong>{trade}</p></article>)}</div></section>
 
 
@@ -355,7 +355,7 @@ export default function CECOAppCaseStudy() {
       </section>
 
       {/* ── Design Decision ── */}
-      <details className="editorial-detail" id="alternatives"><summary>Alternatives and trade-offs</summary><section className="py-20 border-t border-white/06">
+      <div id="alternatives" className="editorial-decision"><section className="py-20 border-t border-white/06">
         <div className="max-w-7xl mx-auto px-6">
           <div className="grid md:grid-cols-2 gap-16 items-start">
             <Reveal>
@@ -395,7 +395,7 @@ export default function CECOAppCaseStudy() {
             </Reveal>
           </div>
         </div>
-      </section></details>
+      </section></div>
 
       {/* ── Gallery ── */}
       <section id="gallery" className="py-20 border-t border-white/06">
