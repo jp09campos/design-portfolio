@@ -605,7 +605,7 @@ export default function ArtCityTourNavCaseStudy() {
       </section>
 
       {/* What we didn't choose */}
-      <details className="editorial-detail" id="alternatives"><summary>Alternatives and trade-offs</summary><section className="py-20 border-t border-white/06">
+      <div id="alternatives" className="editorial-decision"><section className="py-20 border-t border-white/06">
         <div className="max-w-7xl mx-auto px-6">
           <div className="grid md:grid-cols-2 gap-16 items-start">
             <Reveal>
@@ -670,7 +670,7 @@ export default function ArtCityTourNavCaseStudy() {
             </Reveal>
           </div>
         </div>
-      </section></details>
+      </section></div>
 
       {/* Learnings */}
       <details className="editorial-detail" id="reflection"><summary>Additional reflections</summary><section className="py-20 border-t border-white/06">
