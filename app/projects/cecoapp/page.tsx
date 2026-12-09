@@ -36,8 +36,8 @@ function Lightbox({ images, activeIndex, onClose }: { images: { src: string; alt
         transition={{ duration: 0.25 }} className="relative max-w-xs sm:max-w-sm md:max-w-md w-full mx-6" onClick={e => e.stopPropagation()}>
         <Image src={images[current].src} alt={images[current].alt} width={390} height={844} className="w-full h-auto" />
       </motion.div>
-      <button onClick={e => { e.stopPropagation(); prev() }} className="absolute left-4 top-1/2 -translate-y-1/2 w-10 h-10 flex items-center justify-center rounded-full border border-white/15 text-white/50 hover:text-white hover:border-white/40 transition-colors">←</button>
-      <button onClick={e => { e.stopPropagation(); next() }} className="absolute right-4 top-1/2 -translate-y-1/2 w-10 h-10 flex items-center justify-center rounded-full border border-white/15 text-white/50 hover:text-white hover:border-white/40 transition-colors">→</button>
+      <button onClick={e => { e.stopPropagation(); prev() }} className="absolute left-4 top-1/2 -translate-y-1/2 w-10 h-10 flex items-center justify-center rounded-full border border-white/15 text-white/70 hover:text-white hover:border-white/40 transition-colors">←</button>
+      <button onClick={e => { e.stopPropagation(); next() }} className="absolute right-4 top-1/2 -translate-y-1/2 w-10 h-10 flex items-center justify-center rounded-full border border-white/15 text-white/70 hover:text-white hover:border-white/40 transition-colors">→</button>
     </motion.div>
   )
 }
@@ -64,7 +64,7 @@ function PhaseStep({ number, title, activities, result, accent }: { number: stri
         <h3 className="font-display font-bold text-white text-lg mb-3">{title}</h3>
         <ul className="space-y-2 mb-4">
           {activities.map((a, i) => (
-            <li key={i} className="flex items-start gap-2 text-sm text-white/55">
+            <li key={i} className="flex items-start gap-2 text-sm text-white/75">
               <span className="w-1.5 h-1.5 rounded-full mt-1.5 shrink-0" style={{ background: accent }} />
               {a}
             </li>
@@ -95,11 +95,11 @@ export default function CECOAppCaseStudy() {
 
       {/* Back nav */}
       <motion.div initial={{ opacity: 0, x: -20 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.5 }} className="fixed top-6 left-6 z-50">
-        <Link href="/" className="inline-flex items-center gap-2 text-[13px] text-white/40 hover:text-white/80 transition-colors duration-300">← Back to work</Link>
+        <Link href="/#projects" className="inline-flex items-center gap-2 text-[13px] text-white/40 hover:text-white/80 transition-colors duration-300">← Back to work</Link>
       </motion.div>
 
       {/* ── Hero ── */}
-      <section ref={heroRef} className="relative min-h-screen flex items-end pt-20 md:pt-0 pb-20 overflow-hidden">
+      <section ref={heroRef} className="relative min-h-[60vh] flex items-end pt-24 pb-12 overflow-hidden">
         <div className="absolute inset-0 pointer-events-none" style={{ background: 'radial-gradient(ellipse at center, transparent 45%, rgba(8,8,8,0.7) 100%)' }} />
         <motion.div style={{ y: heroY }} className="relative max-w-7xl mx-auto px-6 w-full">
           <div className="grid md:grid-cols-[1fr_3fr] gap-10 items-end">
@@ -113,12 +113,12 @@ export default function CECOAppCaseStudy() {
               <motion.h1 initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.2 }} className="font-display text-5xl md:text-7xl lg:text-8xl font-bold leading-[0.95] mb-6">
                 CECOApp<br /><span className="text-white/45">Mobile E-commerce</span>
               </motion.h1>
-              <motion.p initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.3 }} className="text-white/50 text-lg mb-8 max-w-2xl">
+              <motion.p initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.3 }} className="text-white/70 text-lg mb-8 max-w-2xl">
                 A master’s capstone exploring a mobile e-commerce experience for Cecotec, from product discovery to post-purchase support.
               </motion.p>
               <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.35 }} className="flex flex-wrap gap-3 mb-10">
                 {['Mobile UX', 'Double Diamond', 'Atomic Design', 'E-commerce', 'Usability Testing', 'Card Sorting'].map((tag) => (
-                  <span key={tag} className="px-3 py-1.5 rounded-full text-xs text-white/50 glass border border-white/08">{tag}</span>
+                  <span key={tag} className="px-3 py-1.5 rounded-full text-xs text-white/70 glass border border-white/08">{tag}</span>
                 ))}
               </motion.div>
               <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.45 }} className="grid grid-cols-2 gap-4">
@@ -140,20 +140,20 @@ export default function CECOAppCaseStudy() {
             </motion.div>
           </div>
         </motion.div>
-      </section>
+      </section><section id="case-summary" className="editorial-summary max-w-7xl mx-auto px-6 py-12"><p className="text-xs uppercase tracking-widest text-sky-300">Executive summary · Master’s capstone · Product Design</p><h2 className="font-display text-3xl md:text-4xl font-bold mt-4 mb-8">Design around shopping behavior, not the web taxonomy</h2><div className="grid md:grid-cols-3 gap-6"><article className="border-t border-white/20 pt-4"><h3 className="text-sm font-semibold text-sky-300 mb-3">Challenge</h3><p className="text-white/85 leading-relaxed">A dedicated mobile experience needed to support discovery, purchase and post-purchase needs.</p></article><article className="border-t border-white/20 pt-4"><h3 className="text-sm font-semibold text-sky-300 mb-3">Design response</h3><p className="text-white/85 leading-relaxed">Card sorting informed navigation; three profiles and Atomic Design guided reusable patterns.</p></article><article className="border-t border-white/20 pt-4"><h3 className="text-sm font-semibold text-sky-300 mb-3">Evidence & status</h3><p className="text-white/85 leading-relaxed">31 card-sort participants (16 complete), seven usability testers; academic prototype.</p></article></div></section>
 
-      <section aria-label="Case study overview" className="max-w-7xl mx-auto px-6 py-12 border-t border-white/10">
+      <section id="overview" aria-label="Case study overview" className="max-w-7xl mx-auto px-6 py-12 border-t border-white/10">
         <div className="grid gap-6 md:grid-cols-3">
           <div className="rounded-2xl border border-white/10 p-5"><h2 className="text-xs uppercase tracking-widest text-white/60 mb-3">My role</h2><p className="text-sm leading-relaxed text-white/80">Master’s capstone · UX/Product Design</p></div>
           <div className="rounded-2xl border border-white/10 p-5"><h2 className="text-xs uppercase tracking-widest text-white/60 mb-3">Design scope</h2><p className="text-sm leading-relaxed text-white/80">Research, information architecture, Atomic Design and interactive prototyping</p></div>
           <div className="rounded-2xl border border-white/10 p-5"><h2 className="text-xs uppercase tracking-widest text-white/60 mb-3">Evidence & status</h2><p className="text-sm leading-relaxed text-white/80">31 card sorting participants (16 complete responses), 45 cards and four tested journeys. Academic prototype, not a commercial launch.</p></div>
         </div>
       </section>
-<section aria-label="Design rationale" className="max-w-7xl mx-auto px-6 py-16 border-t border-white/10"><p className="text-xs uppercase tracking-widest text-sky-300 mb-4">Decision rationale</p><h2 className="font-display text-3xl md:text-4xl font-bold mb-8">Why this direction matters</h2><div className="grid md:grid-cols-2 gap-5">{[["Rebuild navigation around research","The documented alternative was to mirror the existing web taxonomy. Open card sorting (31 participants, 16 complete responses, 45 cards) informed a dedicated mobile information architecture instead.","The trade-off was additional design effort versus reusing the existing structure. The evidence supports the prototype direction, not a measured commercial conversion increase."],["Balance distinct shopping needs through reusable patterns","The three profiles prioritize speed, technical comparison and accessible navigation differently. Atomic Design organizes the interface from atoms through pages to support consistency across those journeys.","Seven usability participants informed prototype refinement; this is formative evidence rather than proof of population-wide usability."]].map(([title,reason,trade])=><article key={title} className="rounded-2xl border border-white/15 p-6 md:p-8"><h3 className="text-xl font-semibold mb-4">{title}</h3><p className="text-white/80 leading-relaxed">{reason}</p><p className="mt-5 pt-5 border-t border-white/10 text-sm text-white/70 leading-relaxed"><strong className="text-white">Trade-off &amp; evidence: </strong>{trade}</p></article>)}</div></section>
+<section id="decisions" aria-label="Design rationale" className="max-w-7xl mx-auto px-6 py-16 border-t border-white/10"><p className="text-xs uppercase tracking-widest text-sky-300 mb-4">Decision rationale</p><h2 className="font-display text-3xl md:text-4xl font-bold mb-8">Why this direction matters</h2><div className="grid md:grid-cols-2 gap-5">{[["Rebuild navigation around research","The documented alternative was to mirror the existing web taxonomy. Open card sorting (31 participants, 16 complete responses, 45 cards) informed a dedicated mobile information architecture instead.","The trade-off was additional design effort versus reusing the existing structure. The evidence supports the prototype direction, not a measured commercial conversion increase."],["Balance distinct shopping needs through reusable patterns","The three profiles prioritize speed, technical comparison and accessible navigation differently. Atomic Design organizes the interface from atoms through pages to support consistency across those journeys.","Seven usability participants informed prototype refinement; this is formative evidence rather than proof of population-wide usability."]].map(([title,reason,trade])=><article key={title} className="rounded-2xl border border-white/15 p-6 md:p-8"><h3 className="text-xl font-semibold mb-4">{title}</h3><p className="text-white/80 leading-relaxed">{reason}</p><p className="mt-5 pt-5 border-t border-white/10 text-sm text-white/70 leading-relaxed"><strong className="text-white">Trade-off &amp; evidence: </strong>{trade}</p></article>)}</div></section>
 
 
       {/* ── Context ── */}
-      <section className="py-24">
+      <section id="context" className="py-24">
         <div className="max-w-7xl mx-auto px-6">
           <Reveal>
             <div className="flex items-center gap-3 mb-4">
@@ -179,7 +179,7 @@ export default function CECOAppCaseStudy() {
       </section>
 
       {/* ── Impact ── */}
-      <section className="py-20 border-t border-white/06">
+      <section id="impact" className="py-20 border-t border-white/06">
         <div className="max-w-7xl mx-auto px-6">
           <Reveal>
             <div className="flex items-center gap-3 mb-4">
@@ -187,7 +187,7 @@ export default function CECOAppCaseStudy() {
               <span className="text-xs font-semibold tracking-widest uppercase" style={{ color: highlight }}>Impact</span>
             </div>
             <h2 className="font-display text-3xl md:text-4xl font-bold text-white mb-4">Results</h2>
-            <p className="text-white/50 text-sm max-w-xl mb-12 leading-relaxed">
+            <p className="text-white/70 text-sm max-w-xl mb-12 leading-relaxed">
               A validated, dev-ready prototype grounded in real user behavior — not web assumptions.
             </p>
           </Reveal>
@@ -201,7 +201,7 @@ export default function CECOAppCaseStudy() {
                 <div className="glass rounded-2xl p-6 border border-white/08 text-center">
                   <p className="font-display font-bold text-5xl md:text-6xl mb-2 leading-none" style={{ color: item.color }}>{item.value}</p>
                   <p className="font-semibold text-white text-sm mb-2">{item.label}</p>
-                  <p className="text-xs text-white/50 leading-relaxed">{item.desc}</p>
+                  <p className="text-xs text-white/70 leading-relaxed">{item.desc}</p>
                 </div>
               </Reveal>
             ))}
@@ -218,7 +218,7 @@ export default function CECOAppCaseStudy() {
       </section>
 
       {/* ── Methodology ── */}
-      <section className="py-20 border-t border-white/06">
+      <details className="editorial-detail" id="method"><summary>Research and process details</summary><section className="py-20 border-t border-white/06">
         <div className="max-w-7xl mx-auto px-6">
           <Reveal>
             <div className="flex items-center gap-3 mb-4">
@@ -274,10 +274,10 @@ export default function CECOAppCaseStudy() {
             </Reveal>
           </div>
         </div>
-      </section>
+      </section></details>
 
       {/* ── User Personas ── */}
-      <section className="py-20 border-t border-white/06">
+      <details className="editorial-detail" id="personas"><summary>User profiles and priorities</summary><section className="py-20 border-t border-white/06">
         <div className="max-w-7xl mx-auto px-6">
           <Reveal>
             <div className="flex items-center gap-3 mb-4">
@@ -285,7 +285,7 @@ export default function CECOAppCaseStudy() {
               <span className="text-xs font-semibold tracking-widest uppercase" style={{ color: accent }}>User Personas</span>
             </div>
             <h2 className="font-display text-3xl md:text-4xl font-bold text-white mb-4">Three profiles, one consistent experience</h2>
-            <p className="text-white/50 text-sm max-w-xl mb-12 leading-relaxed">
+            <p className="text-white/70 text-sm max-w-xl mb-12 leading-relaxed">
               3 distinct personas drove every design decision — from tap target size to navigation depth.
             </p>
           </Reveal>
@@ -299,7 +299,7 @@ export default function CECOAppCaseStudy() {
                 <div className="glass rounded-2xl p-6 border border-white/08 h-full">
                   <span className="text-4xl mb-4 block">{p.emoji}</span>
                   <h3 className="font-display font-bold text-white text-lg mb-3">{p.name}</h3>
-                  <p className="text-sm text-white/55 leading-relaxed mb-4">{p.desc}</p>
+                  <p className="text-sm text-white/75 leading-relaxed mb-4">{p.desc}</p>
                   <div>
                     <p className="text-xs font-semibold tracking-widest uppercase text-white/30 mb-2">Priorities</p>
                     <div className="flex flex-wrap gap-2">
@@ -313,10 +313,10 @@ export default function CECOAppCaseStudy() {
             ))}
           </div>
         </div>
-      </section>
+      </section></details>
 
       {/* ── Solution ── */}
-      <section className="py-20 border-t border-white/06">
+      <section id="solution" className="py-20 border-t border-white/06">
         <div className="max-w-7xl mx-auto px-6">
           <Reveal>
             <div className="flex items-center gap-3 mb-4">
@@ -324,7 +324,7 @@ export default function CECOAppCaseStudy() {
               <span className="text-xs font-semibold tracking-widest uppercase" style={{ color: accent }}>Solution</span>
             </div>
             <h2 className="font-display text-3xl md:text-4xl font-bold text-white mb-4">CECOApp — four pillars</h2>
-            <p className="text-white/50 text-sm max-w-xl mb-12 leading-relaxed">
+            <p className="text-white/70 text-sm max-w-xl mb-12 leading-relaxed">
               Structured around four core pillars addressing the full lifecycle from discovery through community.
             </p>
           </Reveal>
@@ -344,7 +344,7 @@ export default function CECOAppCaseStudy() {
                         <span className="text-xs font-bold" style={{ color: pillar.color }}>{pillar.number}</span>
                         <h3 className="font-semibold text-white">{pillar.title}</h3>
                       </div>
-                      <p className="text-sm text-white/55 leading-relaxed">{pillar.desc}</p>
+                      <p className="text-sm text-white/75 leading-relaxed">{pillar.desc}</p>
                     </div>
                   </div>
                 </div>
@@ -355,7 +355,7 @@ export default function CECOAppCaseStudy() {
       </section>
 
       {/* ── Design Decision ── */}
-      <section className="py-20 border-t border-white/06">
+      <details className="editorial-detail" id="alternatives"><summary>Alternatives and trade-offs</summary><section className="py-20 border-t border-white/06">
         <div className="max-w-7xl mx-auto px-6">
           <div className="grid md:grid-cols-2 gap-16 items-start">
             <Reveal>
@@ -395,10 +395,10 @@ export default function CECOAppCaseStudy() {
             </Reveal>
           </div>
         </div>
-      </section>
+      </section></details>
 
       {/* ── Gallery ── */}
-      <section className="py-20 border-t border-white/06">
+      <section id="gallery" className="py-20 border-t border-white/06">
         <div className="max-w-7xl mx-auto px-6">
           <Reveal>
             <div className="flex items-center gap-3 mb-4">
@@ -422,7 +422,7 @@ export default function CECOAppCaseStudy() {
       </section>
 
       {/* ── Learnings ── */}
-      <section className="py-20 border-t border-white/06">
+      <details className="editorial-detail" id="reflection"><summary>Additional reflections</summary><section className="py-20 border-t border-white/06">
         <div className="max-w-7xl mx-auto px-6">
           <div className="grid md:grid-cols-2 gap-16 items-start">
             <Reveal>
@@ -452,7 +452,7 @@ export default function CECOAppCaseStudy() {
                     <div className="w-2 h-2 rounded-full mt-1.5 shrink-0" style={{ background: highlight }} />
                     <div>
                       <p className="font-semibold text-white text-sm mb-1">{item.title}</p>
-                      <p className="text-xs text-white/50 leading-relaxed">{item.desc}</p>
+                      <p className="text-xs text-white/70 leading-relaxed">{item.desc}</p>
                     </div>
                   </div>
                 ))}
@@ -460,16 +460,16 @@ export default function CECOAppCaseStudy() {
             </Reveal>
           </div>
         </div>
-      </section>
+      </section></details>
 
       {/* ── CTA ── */}
-      <section className="py-20 border-t border-white/08">
+      <section id="contact" className="py-20 border-t border-white/08">
         <div className="max-w-7xl mx-auto px-6">
           <Reveal>
             <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
               <div>
                 <h2 className="font-display text-2xl md:text-3xl font-bold text-white mb-2">Explore the interactive prototype</h2>
-                <p className="text-white/50 text-sm">Complete flows, design system, and annotated specs — live on Figma.</p>
+                <p className="text-white/70 text-sm">Complete flows, design system, and annotated specs — live on Figma.</p>
               </div>
               <div className="flex flex-wrap gap-3">
                 <motion.a
@@ -481,7 +481,7 @@ export default function CECOAppCaseStudy() {
                   View Prototype
                   <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" /></svg>
                 </motion.a>
-                <Link href="/" className="inline-flex items-center gap-2 px-6 py-3 rounded-full glass text-sm text-white/60 hover:text-white transition-colors border border-white/08">Back to portfolio</Link>
+                <Link href="/#projects" className="inline-flex items-center gap-2 px-6 py-3 rounded-full glass text-sm text-white/60 hover:text-white transition-colors border border-white/08">Back to portfolio</Link>
               </div>
             </div>
           </Reveal>
@@ -496,7 +496,7 @@ export default function CECOAppCaseStudy() {
       <footer className="border-t border-white/[0.06] py-8 px-6">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           <p className="text-[13px] text-white/30 font-display tracking-wide">© 2026 JP Campos</p>
-          <Link href="/" className="text-[13px] text-white/30 hover:text-white/60 transition-colors">← Back to work</Link>
+          <Link href="/#projects" className="text-[13px] text-white/30 hover:text-white/60 transition-colors">← Back to work</Link>
         </div>
       </footer>
 
