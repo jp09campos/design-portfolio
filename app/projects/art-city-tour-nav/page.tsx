@@ -50,7 +50,7 @@ function PhaseStep({
         <h3 className="font-display font-bold text-white text-lg mb-3">{title}</h3>
         <ul className="space-y-2 mb-4">
           {activities.map((a, i) => (
-            <li key={i} className="flex items-start gap-2 text-sm text-white/55">
+            <li key={i} className="flex items-start gap-2 text-sm text-white/75">
               <span className="w-1.5 h-1.5 rounded-full mt-1.5 shrink-0" style={{ background: accent }} />
               {a}
             </li>
@@ -84,7 +84,7 @@ export default function ArtCityTourNavCaseStudy() {
         className="fixed top-6 left-6 z-50"
       >
         <Link
-          href="/"
+          href="/#projects"
           className="inline-flex items-center gap-2 text-[13px] text-white/40 hover:text-white/80 transition-colors duration-300"
         >
           ← Back to work
@@ -92,7 +92,7 @@ export default function ArtCityTourNavCaseStudy() {
       </motion.div>
 
       {/* Hero */}
-      <section ref={heroRef} className="relative min-h-screen flex items-end pt-20 md:pt-0 pb-20 overflow-hidden">
+      <section ref={heroRef} className="relative min-h-[60vh] flex items-end pt-24 pb-12 overflow-hidden">
         <div className="absolute inset-0 pointer-events-none" style={{ background: 'radial-gradient(ellipse at center, transparent 45%, rgba(8,8,8,0.7) 100%)' }} />
 
         <motion.div style={{ y: heroY }} className="relative max-w-7xl mx-auto px-6 w-full">
@@ -121,7 +121,7 @@ export default function ArtCityTourNavCaseStudy() {
               <motion.p
                 initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, delay: 0.3 }}
-                className="text-white/50 text-lg mb-8 max-w-2xl"
+                className="text-white/70 text-lg mb-8 max-w-2xl"
               >
                 Real-time navigation app for Art City Tour — a nocturnal cultural event in San José where visitors
                 move between art venues in shuttle buses. Designed for orientation, transport tracking, and friend
@@ -134,7 +134,7 @@ export default function ArtCityTourNavCaseStudy() {
                 className="flex flex-wrap gap-3 mb-10"
               >
                 {['Mobile UX', 'Navigation Design', 'SF Design System', 'Accessibility', 'WCAG AA–AAA', 'Paper Prototyping'].map((tag) => (
-                  <span key={tag} className="px-3 py-1.5 rounded-full text-xs text-white/50 glass border border-white/08">
+                  <span key={tag} className="px-3 py-1.5 rounded-full text-xs text-white/70 glass border border-white/08">
                     {tag}
                   </span>
                 ))}
@@ -169,10 +169,10 @@ export default function ArtCityTourNavCaseStudy() {
             </motion.div>
           </div>
         </motion.div>
-      </section>
+      </section><section id="case-summary" className="editorial-summary max-w-7xl mx-auto px-6 py-12"><p className="text-xs uppercase tracking-widest text-sky-300">Executive summary · Academic project · Mobile UX</p><h2 className="font-display text-3xl md:text-4xl font-bold mt-4 mb-8">Put critical navigation one tap away</h2><div className="grid md:grid-cols-3 gap-6"><article className="border-t border-white/20 pt-4"><h3 className="text-sm font-semibold text-sky-300 mb-3">Challenge</h3><p className="text-white/85 leading-relaxed">Visitors needed transport and orientation information while moving through a nighttime event.</p></article><article className="border-t border-white/20 pt-4"><h3 className="text-sm font-semibold text-sky-300 mb-3">Design response</h3><p className="text-white/85 leading-relaxed">Prioritized bus stops, times and directions; paper testing informed icon changes and high-contrast UI.</p></article><article className="border-t border-white/20 pt-4"><h3 className="text-sm font-semibold text-sky-300 mb-3">Evidence & status</h3><p className="text-white/85 leading-relaxed">15 paper-prototype testers; zero failures on reported high-frequency tasks, not live-event outcomes.</p></article></div></section>
 
       {/* Context */}
-      <section className="py-24">
+      <section id="context" className="py-24">
         <div className="max-w-7xl mx-auto px-6">
           <div className="grid md:grid-cols-2 gap-16 items-start">
             <Reveal>
@@ -209,7 +209,7 @@ export default function ArtCityTourNavCaseStudy() {
                   <p className="text-xs font-semibold tracking-widest uppercase text-white/30 mb-3">Design System</p>
                   <div className="flex flex-wrap gap-2">
                     {['SF Pro Typography', 'SF Symbols (iOS)', 'Figma', 'Paper Prototyping'].map((tool) => (
-                      <span key={tool} className="px-2.5 py-1 rounded-full text-xs text-white/50 bg-white/04 border border-white/08">
+                      <span key={tool} className="px-2.5 py-1 rounded-full text-xs text-white/70 bg-white/04 border border-white/08">
                         {tool}
                       </span>
                     ))}
@@ -222,7 +222,7 @@ export default function ArtCityTourNavCaseStudy() {
       </section>
 
       {/* Impact (moved up) */}
-      <section className="py-20 border-t border-white/06">
+      <section id="impact" className="py-20 border-t border-white/06">
         <div className="max-w-7xl mx-auto px-6">
           <Reveal>
             <div className="flex items-center gap-3 mb-4">
@@ -257,7 +257,7 @@ export default function ArtCityTourNavCaseStudy() {
                 <div className="glass rounded-2xl p-6 border border-white/08">
                   <p className="font-display font-bold text-4xl md:text-5xl mb-2" style={{ color: item.color }}>{item.value}</p>
                   <p className="font-semibold text-white text-sm mb-2">{item.label}</p>
-                  <p className="text-xs text-white/50 leading-relaxed">{item.desc}</p>
+                  <p className="text-xs text-white/70 leading-relaxed">{item.desc}</p>
                 </div>
               </Reveal>
             ))}
@@ -272,7 +272,7 @@ export default function ArtCityTourNavCaseStudy() {
       </section>
 
       {/* Methodology */}
-      <section className="py-20 border-t border-white/06">
+      <details className="editorial-detail" id="method"><summary>Research and process details</summary><section className="py-20 border-t border-white/06">
         <div className="max-w-7xl mx-auto px-6">
           <Reveal>
             <div className="flex items-center gap-3 mb-4">
@@ -341,10 +341,10 @@ export default function ArtCityTourNavCaseStudy() {
             </Reveal>
           </div>
         </div>
-      </section>
+      </section></details>
 
       {/* User Personas */}
-      <section className="py-20 border-t border-white/06">
+      <details className="editorial-detail" id="personas"><summary>User profiles and priorities</summary><section className="py-20 border-t border-white/06">
         <div className="max-w-7xl mx-auto px-6">
           <Reveal>
             <div className="flex items-center gap-3 mb-4">
@@ -354,7 +354,7 @@ export default function ArtCityTourNavCaseStudy() {
             <h2 className="font-display text-3xl md:text-4xl font-bold text-white mb-4">
               Three personas — validated by survey
             </h2>
-            <p className="text-white/50 text-sm max-w-xl mb-12 leading-relaxed">
+            <p className="text-white/70 text-sm max-w-xl mb-12 leading-relaxed">
               Representation percentages derived from survey data. Design decisions on density, navigation depth,
               and social features were weighted by persona distribution.
             </p>
@@ -394,7 +394,7 @@ export default function ArtCityTourNavCaseStudy() {
                     <span className="font-display font-bold text-2xl" style={{ color: p.color }}>{p.pct}</span>
                   </div>
                   <h3 className="font-display font-bold text-white text-lg mb-3">{p.name}</h3>
-                  <p className="text-sm text-white/55 leading-relaxed mb-4">{p.desc}</p>
+                  <p className="text-sm text-white/75 leading-relaxed mb-4">{p.desc}</p>
                   <div>
                     <p className="text-xs font-semibold tracking-widest uppercase text-white/30 mb-2">Key Needs</p>
                     <div className="flex flex-wrap gap-2">
@@ -410,10 +410,10 @@ export default function ArtCityTourNavCaseStudy() {
             ))}
           </div>
         </div>
-      </section>
+      </section></details>
 
       {/* Solution — 3 sections */}
-      <section className="py-20 border-t border-white/06">
+      <section id="solution" className="py-20 border-t border-white/06">
         <div className="max-w-7xl mx-auto px-6">
           <Reveal>
             <div className="flex items-center gap-3 mb-4">
@@ -423,7 +423,7 @@ export default function ArtCityTourNavCaseStudy() {
             <h2 className="font-display text-3xl md:text-4xl font-bold text-white mb-4">
               Three sections, one tap away
             </h2>
-            <p className="text-white/50 text-sm max-w-xl mb-12 leading-relaxed">
+            <p className="text-white/70 text-sm max-w-xl mb-12 leading-relaxed">
               The app is structured around 3 primary sections accessible from a bottom tab bar.
               Every high-frequency task is reachable in a single tap from the home screen.
             </p>
@@ -441,7 +441,7 @@ export default function ArtCityTourNavCaseStudy() {
                   <p className="text-white/60 leading-relaxed mb-5">Real-time location of shuttle buses and stops. The highest-traffic feature — accounts for 35% of expected usage. One tap to see the nearest bus stop.</p>
                   <ul className="space-y-2">
                     {['Live bus positions', 'Stop list with distance', 'Arrival time estimates', 'Route for each bus'].map((f) => (
-                      <li key={f} className="flex items-center gap-2 text-sm text-white/50">
+                      <li key={f} className="flex items-center gap-2 text-sm text-white/70">
                         <span className="w-1.5 h-1.5 rounded-full shrink-0" style={{ background: accent }} />
                         {f}
                       </li>
@@ -465,7 +465,7 @@ export default function ArtCityTourNavCaseStudy() {
                   <p className="text-white/60 leading-relaxed mb-5">Preset and custom routes between venues. Directions from current location. Second-highest traffic cluster at 15% of expected usage.</p>
                   <ul className="space-y-2">
                     {['Preset venue routes', 'Custom route builder', 'Turn-by-turn directions', 'Walking distance + time'].map((f) => (
-                      <li key={f} className="flex items-center gap-2 text-sm text-white/50">
+                      <li key={f} className="flex items-center gap-2 text-sm text-white/70">
                         <span className="w-1.5 h-1.5 rounded-full shrink-0" style={{ background: '#f87171' }} />
                         {f}
                       </li>
@@ -489,7 +489,7 @@ export default function ArtCityTourNavCaseStudy() {
                   <p className="text-white/60 leading-relaxed mb-5">Real-time location and coordination with other attendees. Built for La Pelotera — the majority persona at 59%.</p>
                   <ul className="space-y-2">
                     {['Friend location on map', 'Meetup suggestions', 'Group coordination', 'In-app messaging'].map((f) => (
-                      <li key={f} className="flex items-center gap-2 text-sm text-white/50">
+                      <li key={f} className="flex items-center gap-2 text-sm text-white/70">
                         <span className="w-1.5 h-1.5 rounded-full shrink-0" style={{ background: '#f9a8d4' }} />
                         {f}
                       </li>
@@ -510,11 +510,11 @@ export default function ArtCityTourNavCaseStudy() {
               <div className="grid md:grid-cols-3 gap-6">
                 <div>
                   <p className="text-sm font-semibold text-white mb-2">Typography</p>
-                  <p className="text-xs text-white/50 leading-relaxed">SF Pro — Apple&apos;s system font. Chosen for legibility on small screens in low-light conditions, with extensive real-world validation across iOS apps.</p>
+                  <p className="text-xs text-white/70 leading-relaxed">SF Pro — Apple&apos;s system font. Chosen for legibility on small screens in low-light conditions, with extensive real-world validation across iOS apps.</p>
                 </div>
                 <div>
                   <p className="text-sm font-semibold text-white mb-2">Iconography</p>
-                  <p className="text-xs text-white/50 leading-relaxed">SF Symbols — leverages established iOS mental models. Users recognize navigation patterns from apps they already use daily, reducing the learning curve.</p>
+                  <p className="text-xs text-white/70 leading-relaxed">SF Symbols — leverages established iOS mental models. Users recognize navigation patterns from apps they already use daily, reducing the learning curve.</p>
                 </div>
                 <div>
                   <p className="text-sm font-semibold text-white mb-3">Color per Section</p>
@@ -526,7 +526,7 @@ export default function ArtCityTourNavCaseStudy() {
                     ].map((c) => (
                       <div key={c.label} className="flex items-center gap-2">
                         <div className="w-3 h-3 rounded-full shrink-0" style={{ background: c.color }} />
-                        <span className="text-xs text-white/50">{c.label}</span>
+                        <span className="text-xs text-white/70">{c.label}</span>
                       </div>
                     ))}
                   </div>
@@ -538,7 +538,7 @@ export default function ArtCityTourNavCaseStudy() {
       </section>
 
       {/* Accessibility */}
-      <section className="py-20 border-t border-white/06">
+      <section id="accessibility" className="py-20 border-t border-white/06">
         <div className="max-w-7xl mx-auto px-6">
           <Reveal>
             <div className="flex items-center gap-3 mb-4">
@@ -562,7 +562,7 @@ export default function ArtCityTourNavCaseStudy() {
                     { label: 'Tab bar active state', ratio: '7.05:1', level: 'AAA' },
                   ].map((item) => (
                     <div key={item.label} className="flex items-center justify-between py-2 border-b border-white/05 last:border-0">
-                      <span className="text-xs text-white/55">{item.label}</span>
+                      <span className="text-xs text-white/75">{item.label}</span>
                       <div className="flex items-center gap-2">
                         <span className="text-xs font-mono text-white/70">{item.ratio}</span>
                         <span className="text-xs font-bold px-2 py-0.5 rounded" style={{
@@ -605,7 +605,7 @@ export default function ArtCityTourNavCaseStudy() {
       </section>
 
       {/* What we didn't choose */}
-      <section className="py-20 border-t border-white/06">
+      <details className="editorial-detail" id="alternatives"><summary>Alternatives and trade-offs</summary><section className="py-20 border-t border-white/06">
         <div className="max-w-7xl mx-auto px-6">
           <div className="grid md:grid-cols-2 gap-16 items-start">
             <Reveal>
@@ -618,7 +618,7 @@ export default function ArtCityTourNavCaseStudy() {
                   What we didn&apos;t choose
                 </h2>
                 <p className="text-white/60 leading-relaxed mb-4">
-                  Reporting (3%), favorites (3%), venue capacity (4%) = 20% of usage. Desirable — but not primary.
+                  Reporting (3%), favorites (3%), venue capacity (4%) = 10% of usage. Desirable — but not primary.
                 </p>
                 <p className="text-white/60 leading-relaxed">
                   Cluttering the interface for a user in motion was not an option. All included — but de-prioritized to secondary actions.
@@ -662,7 +662,7 @@ export default function ArtCityTourNavCaseStudy() {
 
                 <div className="glass rounded-xl p-4 border border-white/08">
                   <p className="text-xs font-semibold tracking-widest uppercase text-white/30 mb-2">Icon change after paper prototype</p>
-                  <p className="text-xs text-white/50 leading-relaxed">
+                  <p className="text-xs text-white/70 leading-relaxed">
                     Original filter icon confused with settings by prototype testers. Replaced with the iOS/Android convention — evidence, not preference.
                   </p>
                 </div>
@@ -670,10 +670,10 @@ export default function ArtCityTourNavCaseStudy() {
             </Reveal>
           </div>
         </div>
-      </section>
+      </section></details>
 
       {/* Learnings */}
-      <section className="py-20 border-t border-white/06">
+      <details className="editorial-detail" id="reflection"><summary>Additional reflections</summary><section className="py-20 border-t border-white/06">
         <div className="max-w-7xl mx-auto px-6">
           <Reveal>
             <div className="flex items-center gap-3 mb-4">
@@ -683,7 +683,7 @@ export default function ArtCityTourNavCaseStudy() {
             <h2 className="font-display text-3xl md:text-4xl font-bold text-white mb-4">
               What this project taught me
             </h2>
-            <p className="text-white/50 leading-relaxed max-w-2xl mb-12">
+            <p className="text-white/70 leading-relaxed max-w-2xl mb-12">
               Designing for a live event — with real motion, low light, and no second chances — forced decisions that purely studio-based projects rarely demand.
             </p>
           </Reveal>
@@ -692,7 +692,7 @@ export default function ArtCityTourNavCaseStudy() {
             {[
               {
                 title: 'Usage data drives architecture',
-                body: '80% of expected usage in 3 features. That number justified every IA decision — the bottom tab bar, one-tap critical tasks, secondary features buried. Without data, those decisions are preferences.',
+                body: '50% of expected usage in 3 features. That number justified every IA decision — the bottom tab bar, one-tap critical tasks, secondary features buried. Without data, those decisions are preferences.',
               },
               {
                 title: 'Paper prototyping is the cheapest test',
@@ -713,16 +713,16 @@ export default function ArtCityTourNavCaseStudy() {
                     <span className="w-1.5 h-1.5 rounded-full mt-2 shrink-0" style={{ background: highlight }} />
                     <h3 className="font-semibold text-white text-sm leading-snug">{item.title}</h3>
                   </div>
-                  <p className="text-xs text-white/55 leading-relaxed pl-4">{item.body}</p>
+                  <p className="text-xs text-white/75 leading-relaxed pl-4">{item.body}</p>
                 </div>
               </Reveal>
             ))}
           </div>
         </div>
-      </section>
+      </section></details>
 
       {/* CTA */}
-      <section className="py-20 border-t border-white/08">
+      <section id="contact" className="py-20 border-t border-white/08">
         <div className="max-w-7xl mx-auto px-6">
           <Reveal>
             <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
@@ -730,7 +730,7 @@ export default function ArtCityTourNavCaseStudy() {
                 <h2 className="font-display text-2xl md:text-3xl font-bold text-white mb-2">
                   See the full project
                 </h2>
-                <p className="text-white/50 text-sm">Interactive prototype live on Figma · Screens on Behance.</p>
+                <p className="text-white/70 text-sm">Interactive prototype live on Figma · Screens on Behance.</p>
               </div>
               <div className="flex flex-wrap gap-3">
                 <motion.a
@@ -759,7 +759,7 @@ export default function ArtCityTourNavCaseStudy() {
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
                   </svg>
                 </motion.a>
-                <Link href="/" className="inline-flex items-center gap-2 px-6 py-3 rounded-full glass text-sm text-white/60 hover:text-white transition-colors border border-white/08">
+                <Link href="/#projects" className="inline-flex items-center gap-2 px-6 py-3 rounded-full glass text-sm text-white/60 hover:text-white transition-colors border border-white/08">
                   Back to portfolio
                 </Link>
               </div>
@@ -777,7 +777,7 @@ export default function ArtCityTourNavCaseStudy() {
       <footer className="border-t border-white/[0.06] py-8 px-6">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           <p className="text-[13px] text-white/30 font-display tracking-wide">© 2026 JP Campos</p>
-          <Link href="/" className="text-[13px] text-white/30 hover:text-white/60 transition-colors">← Back to work</Link>
+          <Link href="/#projects" className="text-[13px] text-white/30 hover:text-white/60 transition-colors">← Back to work</Link>
         </div>
       </footer>
     </div>
