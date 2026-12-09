@@ -241,7 +241,7 @@ export const STATS = [
 export const SOCIAL_LINKS = [
   {
     name: 'LinkedIn',
-    href: 'https://www.linkedin.com/in/jos%C3%A9-pablo-campos-sequeira-b0a9b11bb/',
+    href: 'https://www.linkedin.com/in/jose-pablo-campos-sequeira-b0a9b11bb/',
     icon: 'linkedin',
   },
   {
