@@ -100,11 +100,11 @@ export default function OneDeskCaseStudy() {
 
       {/* Back nav */}
       <motion.div initial={{ opacity: 0, x: -20 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.5 }} className="fixed top-6 left-6 z-50">
-        <Link href="/" className="inline-flex items-center gap-2 text-[13px] text-white/40 hover:text-white/80 transition-colors duration-300">← Back to work</Link>
+        <Link href="/#projects" className="inline-flex items-center gap-2 text-[13px] text-white/40 hover:text-white/80 transition-colors duration-300">← Back to work</Link>
       </motion.div>
 
       {/* ── Hero ── */}
-      <section ref={heroRef} className="relative min-h-screen flex items-end pt-20 md:pt-0 pb-20 overflow-hidden">
+      <section ref={heroRef} className="relative min-h-[60vh] flex items-end pt-24 pb-12 overflow-hidden">
         <div className="absolute inset-0 pointer-events-none" style={{ background: 'radial-gradient(ellipse at center, transparent 45%, rgba(8,8,8,0.7) 100%)' }} />
         <motion.div style={{ y: heroY }} className="relative max-w-7xl mx-auto px-6 w-full">
           <div className="grid md:grid-cols-[1fr_1.8fr] gap-10 items-end">
@@ -118,12 +118,12 @@ export default function OneDeskCaseStudy() {
               <motion.h1 initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.2 }} className="font-display text-5xl md:text-7xl lg:text-8xl font-bold leading-[0.95] mb-6">
                 OneDesk<br /><span className="text-white/45">Portal Unificado</span>
               </motion.h1>
-              <motion.p initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.3 }} className="text-white/50 text-lg mb-8 max-w-xl">
+              <motion.p initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.3 }} className="text-white/70 text-lg mb-8 max-w-xl">
                 Unified enterprise platform for Walmart Central America — warranty lifecycle, digital tickets, and fiscal documents under one ecosystem for 5 user roles.
               </motion.p>
               <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.35 }} className="flex flex-wrap gap-3 mb-10">
                 {['Enterprise UX', 'RBAC Design', 'Living Design System', 'HTML Prototyping', 'Multi-role UX', 'Walmart CA'].map((tag) => (
-                  <span key={tag} className="px-3 py-1.5 rounded-full text-xs text-white/50 glass border border-white/08">{tag}</span>
+                  <span key={tag} className="px-3 py-1.5 rounded-full text-xs text-white/70 glass border border-white/08">{tag}</span>
                 ))}
               </motion.div>
               <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.45 }} className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-xl">
@@ -145,20 +145,20 @@ export default function OneDeskCaseStudy() {
             </motion.div>
           </div>
         </motion.div>
-      </section>
+      </section><section id="case-summary" className="editorial-summary max-w-7xl mx-auto px-6 py-12"><p className="text-xs uppercase tracking-widest text-sky-300">Executive summary · Senior Product Designer · Enterprise UX</p><h2 className="font-display text-3xl md:text-4xl font-bold mt-4 mb-8">Unify operations without flattening permissions</h2><div className="grid md:grid-cols-3 gap-6"><article className="border-t border-white/20 pt-4"><h3 className="text-sm font-semibold text-sky-300 mb-3">Challenge</h3><p className="text-white/85 leading-relaxed">Three disconnected workflows needed a shared platform with distinct access for five roles.</p></article><article className="border-t border-white/20 pt-4"><h3 className="text-sm font-semibold text-sky-300 mb-3">Design response</h3><p className="text-white/85 leading-relaxed">Role-specific navigation, reusable Living Design System patterns and functional prototypes made approvals and exceptional states explicit.</p></article><article className="border-t border-white/20 pt-4"><h3 className="text-sm font-semibold text-sky-300 mb-3">Evidence & status</h3><p className="text-white/85 leading-relaxed">Three modules designed; $434K annual savings is a target, not a measured outcome.</p></article></div></section>
 
-      <section aria-label="Case study overview" className="max-w-7xl mx-auto px-6 py-12 border-t border-white/10">
+      <section id="overview" aria-label="Case study overview" className="max-w-7xl mx-auto px-6 py-12 border-t border-white/10">
         <div className="grid gap-6 md:grid-cols-3">
           <div className="rounded-2xl border border-white/10 p-5"><h2 className="text-xs uppercase tracking-widest text-white/60 mb-3">My role</h2><p className="text-sm leading-relaxed text-white/80">Senior Product Designer</p></div>
           <div className="rounded-2xl border border-white/10 p-5"><h2 className="text-xs uppercase tracking-widest text-white/60 mb-3">Design scope</h2><p className="text-sm leading-relaxed text-white/80">Enterprise workflows, role-based interfaces and Living Design System</p></div>
           <div className="rounded-2xl border border-white/10 p-5"><h2 className="text-xs uppercase tracking-widest text-white/60 mb-3">Evidence & status</h2><p className="text-sm leading-relaxed text-white/80">Functional prototypes and engineering handoff; savings are projected, not measured.</p></div>
         </div>
       </section>
-<section aria-label="Design rationale" className="max-w-7xl mx-auto px-6 py-16 border-t border-white/10"><p className="text-xs uppercase tracking-widest text-sky-300 mb-4">Decision rationale</p><h2 className="font-display text-3xl md:text-4xl font-bold mb-8">Why this direction matters</h2><div className="grid md:grid-cols-2 gap-5">{[["One platform, distinct responsibilities","A shared interface supports three operational modules, but store-level and administrative tasks require different permissions. Role-specific visibility reduces irrelevant actions while preserving a common navigation model.","The trade-off is additional permission and state complexity; interface visibility alone does not enforce backend authorization."],["Make exceptional states part of the workflow","SLA approvals, bulk document selection and loading, empty and error states were included in functional prototypes. Living Design System tokens, icons and reusable components supported consistency.","Functional prototypes clarify behavior before integration, but do not establish production reliability or realized savings."]].map(([title,reason,trade])=><article key={title} className="rounded-2xl border border-white/15 p-6 md:p-8"><h3 className="text-xl font-semibold mb-4">{title}</h3><p className="text-white/80 leading-relaxed">{reason}</p><p className="mt-5 pt-5 border-t border-white/10 text-sm text-white/70 leading-relaxed"><strong className="text-white">Trade-off &amp; evidence: </strong>{trade}</p></article>)}</div></section>
+<section id="decisions" aria-label="Design rationale" className="max-w-7xl mx-auto px-6 py-16 border-t border-white/10"><p className="text-xs uppercase tracking-widest text-sky-300 mb-4">Decision rationale</p><h2 className="font-display text-3xl md:text-4xl font-bold mb-8">Why this direction matters</h2><div className="grid md:grid-cols-2 gap-5">{[["One platform, distinct responsibilities","A shared interface supports three operational modules, but store-level and administrative tasks require different permissions. Role-specific visibility reduces irrelevant actions while preserving a common navigation model.","The trade-off is additional permission and state complexity; interface visibility alone does not enforce backend authorization."],["Make exceptional states part of the workflow","SLA approvals, bulk document selection and loading, empty and error states were included in functional prototypes. Living Design System tokens, icons and reusable components supported consistency.","Functional prototypes clarify behavior before integration, but do not establish production reliability or realized savings."]].map(([title,reason,trade])=><article key={title} className="rounded-2xl border border-white/15 p-6 md:p-8"><h3 className="text-xl font-semibold mb-4">{title}</h3><p className="text-white/80 leading-relaxed">{reason}</p><p className="mt-5 pt-5 border-t border-white/10 text-sm text-white/70 leading-relaxed"><strong className="text-white">Trade-off &amp; evidence: </strong>{trade}</p></article>)}</div></section>
 
 
       {/* ── Context ── */}
-      <section className="py-24">
+      <section id="context" className="py-24">
         <div className="max-w-7xl mx-auto px-6">
           <Reveal>
             <div className="flex items-center gap-3 mb-4">
@@ -202,7 +202,7 @@ export default function OneDeskCaseStudy() {
       </section>
 
       {/* ── Impact ── */}
-      <section className="py-20 border-t border-white/06">
+      <section id="impact" className="py-20 border-t border-white/06">
         <div className="max-w-7xl mx-auto px-6">
           <Reveal>
             <div className="flex items-center gap-3 mb-4">
@@ -210,7 +210,7 @@ export default function OneDeskCaseStudy() {
               <span className="text-xs font-semibold tracking-widest uppercase" style={{ color: highlight }}>Impact & Results</span>
             </div>
             <h2 className="font-display text-3xl md:text-4xl font-bold text-white mb-4">Projected outcomes</h2>
-            <p className="text-white/50 text-sm max-w-xl mb-12 leading-relaxed">
+            <p className="text-white/70 text-sm max-w-xl mb-12 leading-relaxed">
               These are business targets and design scope indicators, not measured post-launch outcomes.
             </p>
           </Reveal>
@@ -243,7 +243,7 @@ export default function OneDeskCaseStudy() {
                       <span className="font-display font-bold text-3xl w-10 shrink-0" style={{ color: item.color }}>{item.value}</span>
                       <div>
                         <p className="text-sm font-semibold text-white">{item.label}</p>
-                        <p className="text-xs text-white/50 mt-0.5">{item.desc}</p>
+                        <p className="text-xs text-white/70 mt-0.5">{item.desc}</p>
                       </div>
                     </div>
                   ))}
@@ -263,7 +263,7 @@ export default function OneDeskCaseStudy() {
                       <span className="font-display font-bold text-3xl w-10 shrink-0" style={{ color: item.color }}>{item.value}</span>
                       <div>
                         <p className="text-sm font-semibold text-white">{item.label}</p>
-                        <p className="text-xs text-white/50 mt-0.5">{item.desc}</p>
+                        <p className="text-xs text-white/70 mt-0.5">{item.desc}</p>
                       </div>
                     </div>
                   ))}
@@ -280,7 +280,7 @@ export default function OneDeskCaseStudy() {
                   </div>
                   <div>
                     <p className="font-semibold text-white mb-1">Delivered as functional dev specifications</p>
-                    <p className="text-sm text-white/55 leading-relaxed">Handed off as high-fidelity functional specs — intended to reduce discovery time and clarify behavior without requiring backend infrastructure.</p>
+                    <p className="text-sm text-white/75 leading-relaxed">Handed off as high-fidelity functional specs — intended to reduce discovery time and clarify behavior without requiring backend infrastructure.</p>
                   </div>
                 </div>
               </div>
@@ -290,7 +290,7 @@ export default function OneDeskCaseStudy() {
       </section>
 
       {/* ── Challenge ── */}
-      <section className="py-20 border-t border-white/06">
+      <section id="challenge" className="py-20 border-t border-white/06">
         <div className="max-w-7xl mx-auto px-6">
           <div className="grid md:grid-cols-2 gap-16 items-start">
             <Reveal>
@@ -344,7 +344,7 @@ export default function OneDeskCaseStudy() {
       </section>
 
       {/* ── Methodology ── */}
-      <section className="py-20 border-t border-white/06">
+      <details className="editorial-detail" id="method"><summary>Research and process details</summary><section className="py-20 border-t border-white/06">
         <div className="max-w-7xl mx-auto px-6">
           <Reveal>
             <div className="flex items-center gap-3 mb-4">
@@ -367,16 +367,16 @@ export default function OneDeskCaseStudy() {
                 <div className="glass rounded-2xl p-6 border border-white/08 h-full">
                   <span className="font-display font-bold text-4xl block mb-4" style={{ color: `${accent}35` }}>{item.number}</span>
                   <h3 className="font-semibold text-white text-sm mb-3 leading-snug">{item.title}</h3>
-                  <p className="text-sm text-white/50 leading-relaxed">{item.desc}</p>
+                  <p className="text-sm text-white/70 leading-relaxed">{item.desc}</p>
                 </div>
               </Reveal>
             ))}
           </div>
         </div>
-      </section>
+      </section></details>
 
       {/* ── Solution — 3 modules ── */}
-      <section className="py-20 border-t border-white/06">
+      <section id="solution" className="py-20 border-t border-white/06">
         <div className="max-w-7xl mx-auto px-6">
           <Reveal>
             <div className="flex items-center gap-3 mb-4">
@@ -384,7 +384,7 @@ export default function OneDeskCaseStudy() {
               <span className="text-xs font-semibold tracking-widest uppercase" style={{ color: accent }}>Solution</span>
             </div>
             <h2 className="font-display text-3xl md:text-4xl font-bold text-white mb-4">Three modules, one ecosystem</h2>
-            <p className="text-white/50 text-sm max-w-xl mb-16 leading-relaxed">Each module built end-to-end — role access, guided flows, and all empty/loading/error states validated.</p>
+            <p className="text-white/70 text-sm max-w-xl mb-16 leading-relaxed">Each module built end-to-end — role access, guided flows, and all empty/loading/error states validated.</p>
           </Reveal>
           <div className="space-y-10">
             <Reveal>
@@ -395,7 +395,7 @@ export default function OneDeskCaseStudy() {
                     <div>
                       <span className="text-xs font-semibold tracking-widest uppercase mb-1 block" style={{ color: accent }}>Phase 1</span>
                       <h3 className="font-display text-2xl font-bold text-white">Portal de Garantías</h3>
-                      <p className="text-white/50 text-sm mt-1">End-to-end warranty lifecycle management</p>
+                      <p className="text-white/70 text-sm mt-1">End-to-end warranty lifecycle management</p>
                     </div>
                   </div>
                   <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -409,7 +409,7 @@ export default function OneDeskCaseStudy() {
                     ].map((f) => (
                       <div key={f.title} className="rounded-xl p-4 border border-white/06 bg-white/[0.02]">
                         <p className="text-sm font-semibold text-white mb-1.5">{f.title}</p>
-                        <p className="text-xs text-white/50 leading-relaxed">{f.desc}</p>
+                        <p className="text-xs text-white/70 leading-relaxed">{f.desc}</p>
                       </div>
                     ))}
                   </div>
@@ -427,7 +427,7 @@ export default function OneDeskCaseStudy() {
                     <div>
                       <span className="text-xs font-semibold tracking-widest uppercase mb-1 block text-emerald-400">Phase 3</span>
                       <h3 className="font-display text-2xl font-bold text-white">Portal Ticket Digital</h3>
-                      <p className="text-white/50 text-sm mt-1">Progressive elimination of physical checkout tickets</p>
+                      <p className="text-white/70 text-sm mt-1">Progressive elimination of physical checkout tickets</p>
                     </div>
                     <span className="text-xs font-semibold px-3 py-1.5 rounded-full bg-emerald-500/15 text-emerald-400 border border-emerald-500/20 shrink-0">$434K/yr savings target</span>
                   </div>
@@ -441,7 +441,7 @@ export default function OneDeskCaseStudy() {
                     ].map((f) => (
                       <div key={f.title} className="rounded-xl p-4 border border-white/06 bg-white/[0.02]">
                         <p className="text-sm font-semibold text-white mb-1.5">{f.title}</p>
-                        <p className="text-xs text-white/50 leading-relaxed">{f.desc}</p>
+                        <p className="text-xs text-white/70 leading-relaxed">{f.desc}</p>
                       </div>
                     ))}
                   </div>
@@ -456,7 +456,7 @@ export default function OneDeskCaseStudy() {
                     <div>
                       <span className="text-xs font-semibold tracking-widest uppercase mb-1 block text-pink-400">New Module</span>
                       <h3 className="font-display text-2xl font-bold text-white">Módulo Docs Fiscales</h3>
-                      <p className="text-white/50 text-sm mt-1">Centralized fiscal document consultation by store</p>
+                      <p className="text-white/70 text-sm mt-1">Centralized fiscal document consultation by store</p>
                     </div>
                     <span className="text-xs font-semibold px-3 py-1.5 rounded-full bg-pink-500/15 text-pink-400 border border-pink-500/20 shrink-0">Admin + Consultor only</span>
                   </div>
@@ -470,7 +470,7 @@ export default function OneDeskCaseStudy() {
                     ].map((f) => (
                       <div key={f.title} className="rounded-xl p-4 border border-white/06 bg-white/[0.02]">
                         <p className="text-sm font-semibold text-white mb-1.5">{f.title}</p>
-                        <p className="text-xs text-white/50 leading-relaxed">{f.desc}</p>
+                        <p className="text-xs text-white/70 leading-relaxed">{f.desc}</p>
                       </div>
                     ))}
                   </div>
@@ -482,7 +482,7 @@ export default function OneDeskCaseStudy() {
       </section>
 
       {/* ── Gallery ── */}
-      <section className="py-20 border-t border-white/06">
+      <section id="gallery" className="py-20 border-t border-white/06">
         <div className="max-w-7xl mx-auto px-6">
           <Reveal>
             <div className="flex items-center gap-3 mb-4">
@@ -490,7 +490,7 @@ export default function OneDeskCaseStudy() {
               <span className="text-xs font-semibold tracking-widest uppercase" style={{ color: accent }}>Screens</span>
             </div>
             <h2 className="font-display text-3xl md:text-4xl font-bold text-white mb-3">Full screen library</h2>
-            <p className="text-white/50 text-sm max-w-xl mb-12 leading-relaxed">All screens across the three modules. Click any image to explore at full resolution.</p>
+            <p className="text-white/70 text-sm max-w-xl mb-12 leading-relaxed">All screens across the three modules. Click any image to explore at full resolution.</p>
           </Reveal>
           <div style={{ columns: 3, columnGap: '15px' }} className="[column-count:2] md:[column-count:3]">
             {GALLERY_IMAGES.map((img, i) => (
@@ -505,7 +505,7 @@ export default function OneDeskCaseStudy() {
       </section>
 
       {/* ── Learnings ── */}
-      <section className="py-20 border-t border-white/06">
+      <details className="editorial-detail" id="reflection"><summary>Additional reflections</summary><section className="py-20 border-t border-white/06">
         <div className="max-w-7xl mx-auto px-6">
           <div className="grid md:grid-cols-2 gap-16 items-start">
             <Reveal>
@@ -535,7 +535,7 @@ export default function OneDeskCaseStudy() {
                     <div className="w-2 h-2 rounded-full mt-1.5 shrink-0" style={{ background: highlight }} />
                     <div>
                       <p className="font-semibold text-white text-sm mb-1">{item.title}</p>
-                      <p className="text-xs text-white/50 leading-relaxed">{item.desc}</p>
+                      <p className="text-xs text-white/70 leading-relaxed">{item.desc}</p>
                     </div>
                   </div>
                 ))}
@@ -543,10 +543,10 @@ export default function OneDeskCaseStudy() {
             </Reveal>
           </div>
         </div>
-      </section>
+      </section></details>
 
       {/* ── NDA Notice ── */}
-      <section className="py-20 border-t border-white/08">
+      <section id="contact" className="py-20 border-t border-white/08">
         <div className="max-w-7xl mx-auto px-6">
           <Reveal>
             <div className="flex flex-col md:flex-row items-start gap-8">
@@ -556,13 +556,13 @@ export default function OneDeskCaseStudy() {
                   <span className="text-xs font-semibold tracking-widest uppercase" style={{ color: accent }}>Prototype Access</span>
                 </div>
                 <h2 className="font-display text-2xl md:text-3xl font-bold text-white mb-3">Protected under NDA</h2>
-                <p className="text-white/50 text-sm leading-relaxed max-w-xl">
+                <p className="text-white/70 text-sm leading-relaxed max-w-xl">
                   Due to legal arrangements in the Walmart employment contract, the interactive prototype, internal documentation, and live environment cannot be shared publicly.
                 </p>
               </div>
               <div className="flex flex-wrap gap-3 md:pt-12">
                 <Link href="/#contact" className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white text-[#080808] text-sm font-medium hover:bg-white/90 transition-colors">Get in touch →</Link>
-                <Link href="/" className="inline-flex items-center gap-2 px-6 py-3 rounded-full glass text-sm text-white/60 hover:text-white transition-colors border border-white/08">Back to portfolio</Link>
+                <Link href="/#projects" className="inline-flex items-center gap-2 px-6 py-3 rounded-full glass text-sm text-white/60 hover:text-white transition-colors border border-white/08">Back to portfolio</Link>
               </div>
             </div>
           </Reveal>
@@ -577,7 +577,7 @@ export default function OneDeskCaseStudy() {
       <footer className="border-t border-white/[0.06] py-8 px-6">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           <p className="text-[13px] text-white/30 font-display tracking-wide">© 2026 JP Campos</p>
-          <Link href="/" className="text-[13px] text-white/30 hover:text-white/60 transition-colors">← Back to work</Link>
+          <Link href="/#projects" className="text-[13px] text-white/30 hover:text-white/60 transition-colors">← Back to work</Link>
         </div>
       </footer>
     </div>
