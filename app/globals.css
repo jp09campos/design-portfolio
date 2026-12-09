@@ -135,3 +135,18 @@ body {
 .project-experience:has(dialog[open]) .light-experience,.project-experience:has(.fixed.z-\\[100\\]) .light-experience{opacity:0}
 }
 @media(prefers-reduced-motion:reduce){.project-experience h1{color:#efefef;background:none}}
+
+/* Editorial case study reading system */
+.editorial-nav{position:sticky;top:0;z-index:60;display:flex;align-items:center;gap:12px;padding:10px max(16px,calc((100vw - 1232px)/2));background:#080808ed;backdrop-filter:blur(18px);border-bottom:1px solid #ffffff20;font-size:13px;color:#efefef}
+.project-experience section[id],.editorial-detail{scroll-margin-top:76px}
+.editorial-detail{max-width:1232px;margin:16px auto;border:1px solid #ffffff26;border-radius:16px;overflow:hidden}
+.editorial-detail>summary{padding:20px 24px;font-weight:600;color:#dcecff;cursor:pointer;background:#ffffff05}
+.editorial-detail>summary:hover{background:#ffffff0c}
+.project-experience .editorial-detail>section{padding-block:32px}
+.project-experience section:not(:first-child){padding-block:clamp(32px,5vw,64px)}
+.project-experience section p{line-height:1.65}
+.project-experience section img{max-width:100%;height:auto}
+.project-experience section h2{letter-spacing:-.025em}
+.project-experience .editorial-summary{border-bottom:1px solid #ffffff20}
+.project-experience .fixed.top-6.left-6{display:none}
+@media(max-width:640px){.editorial-detail{margin-inline:16px}.editorial-nav{gap:6px;font-size:12px}.editorial-nav a{padding-inline:8px}}
