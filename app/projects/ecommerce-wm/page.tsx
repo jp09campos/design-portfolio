@@ -53,7 +53,7 @@ function PhaseStep({
       </div>
       <div className="pt-1">
         <h4 className="font-semibold text-white mb-1">{title}</h4>
-        <p className="text-sm text-white/55 leading-relaxed">{description}</p>
+        <p className="text-sm text-white/75 leading-relaxed">{description}</p>
       </div>
     </div>
   )
@@ -102,7 +102,7 @@ function BugCard({
         </span>
         <h4 className="font-semibold text-white text-sm leading-snug pt-1">{title}</h4>
       </div>
-      <p className="text-sm text-white/55 leading-relaxed mb-3">{detail}</p>
+      <p className="text-sm text-white/75 leading-relaxed mb-3">{detail}</p>
       <div className="flex items-center gap-2 text-xs text-red-400 font-medium">
         <span className="w-1.5 h-1.5 rounded-full bg-red-400 inline-block" />
         {impact}
@@ -151,7 +151,7 @@ export default function EcommerceWMPage() {
     <main className="min-h-screen bg-[#080808] text-[#efefef]">
       {/* ── Back nav ── */}
       <div className="fixed top-6 left-6 z-50">
-        <Link href="/" className="inline-flex items-center gap-2 text-[13px] text-white/40 hover:text-white/80 transition-colors duration-300">← Back to work</Link>
+        <Link href="/#projects" className="inline-flex items-center gap-2 text-[13px] text-white/40 hover:text-white/80 transition-colors duration-300">← Back to work</Link>
       </div>
 
       {/* ══════════════════════════════════════════════════════════
@@ -192,7 +192,7 @@ export default function EcommerceWMPage() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.2 }}
-            className="text-xl text-white/55 max-w-3xl leading-relaxed mb-12"
+            className="text-xl text-white/75 max-w-3xl leading-relaxed mb-12"
           >
             Digital Tours research study across 16 sessions in Costa Rica and Guatemala,
             investigating Walmart CA&apos;s ecommerce CSAT of 6.4 versus the 8.9 competitive benchmark and identifying four critical checkout usability issues.
@@ -211,22 +211,22 @@ export default function EcommerceWMPage() {
             <StatCard value="−3.8" label="CR Gap" sub="pts vs benchmark" />
           </motion.div>
         </div>
-      </section>
+      </section><section id="case-summary" className="editorial-summary max-w-7xl mx-auto px-6 py-12"><p className="text-xs uppercase tracking-widest text-sky-300">Executive summary · UX Research · Walmart Central America</p><h2 className="font-display text-3xl md:text-4xl font-bold mt-4 mb-8">Fix checkout reliability before redesigning</h2><div className="grid md:grid-cols-3 gap-6"><article className="border-t border-white/20 pt-4"><h3 className="text-sm font-semibold text-sky-300 mb-3">Challenge</h3><p className="text-white/85 leading-relaxed">Customer satisfaction lagged the competitive benchmark: 6.4 versus 8.9.</p></article><article className="border-t border-white/20 pt-4"><h3 className="text-sm font-semibold text-sky-300 mb-3">Design response</h3><p className="text-white/85 leading-relaxed">16 Digital Tours across two markets identified four checkout issues and informed a prioritized remediation roadmap.</p></article><article className="border-t border-white/20 pt-4"><h3 className="text-sm font-semibold text-sky-300 mb-3">Evidence & status</h3><p className="text-white/85 leading-relaxed">Research findings and recommendations; post-fix impact remains unmeasured.</p></article></div></section>
 
-      <section aria-label="Case study overview" className="max-w-7xl mx-auto px-6 py-12 border-t border-white/10">
+      <section id="overview" aria-label="Case study overview" className="max-w-7xl mx-auto px-6 py-12 border-t border-white/10">
         <div className="grid gap-6 md:grid-cols-3">
           <div className="rounded-2xl border border-white/10 p-5"><h2 className="text-xs uppercase tracking-widest text-white/60 mb-3">My role</h2><p className="text-sm leading-relaxed text-white/80">UX research · Walmart Central America</p></div>
           <div className="rounded-2xl border border-white/10 p-5"><h2 className="text-xs uppercase tracking-widest text-white/60 mb-3">Design scope</h2><p className="text-sm leading-relaxed text-white/80">Digital Tours, competitive benchmarking and synthesis of usability barriers</p></div>
           <div className="rounded-2xl border border-white/10 p-5"><h2 className="text-xs uppercase tracking-widest text-white/60 mb-3">Evidence & status</h2><p className="text-sm leading-relaxed text-white/80">Prioritized remediation recommendations; no post-launch uplift claimed.</p></div>
         </div>
       </section>
-<section aria-label="Design rationale" className="max-w-7xl mx-auto px-6 py-16 border-t border-white/10"><p className="text-xs uppercase tracking-widest text-sky-300 mb-4">Decision rationale</p><h2 className="font-display text-3xl md:text-4xl font-bold mb-8">Why this direction matters</h2><div className="grid md:grid-cols-2 gap-5">{[["Prioritize checkout reliability before visual redesign","Moderated Digital Tours identified four checkout issues; the associate discount issue appeared in all 16 sessions. The roadmap puts payment and discount reliability ahead of lower-priority interface refinements.","This prioritization targets observed barriers rather than assuming a broad redesign will improve satisfaction."],["Separate observed findings from future impact","Costa Rica scored 5.1 and Guatemala 8.1, against a competitive benchmark of 8.9. The small post-reception follow-up provides additional context, not proof that fulfillment issues are absent.","Repeat Digital Tours and track checkout completion, discount errors and CSAT after remediation to assess whether the recommendations work."]].map(([title,reason,trade])=><article key={title} className="rounded-2xl border border-white/15 p-6 md:p-8"><h3 className="text-xl font-semibold mb-4">{title}</h3><p className="text-white/80 leading-relaxed">{reason}</p><p className="mt-5 pt-5 border-t border-white/10 text-sm text-white/70 leading-relaxed"><strong className="text-white">Trade-off &amp; evidence: </strong>{trade}</p></article>)}</div></section>
+<section id="decisions" aria-label="Design rationale" className="max-w-7xl mx-auto px-6 py-16 border-t border-white/10"><p className="text-xs uppercase tracking-widest text-sky-300 mb-4">Decision rationale</p><h2 className="font-display text-3xl md:text-4xl font-bold mb-8">Why this direction matters</h2><div className="grid md:grid-cols-2 gap-5">{[["Prioritize checkout reliability before visual redesign","Moderated Digital Tours identified four checkout issues; the associate discount issue appeared in all 16 sessions. The roadmap puts payment and discount reliability ahead of lower-priority interface refinements.","This prioritization targets observed barriers rather than assuming a broad redesign will improve satisfaction."],["Separate observed findings from future impact","Costa Rica scored 5.1 and Guatemala 8.1, against a competitive benchmark of 8.9. The small post-reception follow-up provides additional context, not proof that fulfillment issues are absent.","Repeat Digital Tours and track checkout completion, discount errors and CSAT after remediation to assess whether the recommendations work."]].map(([title,reason,trade])=><article key={title} className="rounded-2xl border border-white/15 p-6 md:p-8"><h3 className="text-xl font-semibold mb-4">{title}</h3><p className="text-white/80 leading-relaxed">{reason}</p><p className="mt-5 pt-5 border-t border-white/10 text-sm text-white/70 leading-relaxed"><strong className="text-white">Trade-off &amp; evidence: </strong>{trade}</p></article>)}</div></section>
 
 
       {/* ══════════════════════════════════════════════════════════
           CONTEXT
       ══════════════════════════════════════════════════════════ */}
-      <section className="py-24 px-6">
+      <section id="context" className="py-24 px-6">
         <div className="max-w-5xl mx-auto">
           <Reveal>
             <div className="flex items-center gap-3 mb-4">
@@ -245,7 +245,7 @@ export default function EcommerceWMPage() {
               <div className="glass rounded-3xl p-8 h-full">
                 <div className="text-3xl mb-4">🌎</div>
                 <h3 className="font-semibold text-white mb-3">The Study</h3>
-                <p className="text-sm text-white/55 leading-relaxed">
+                <p className="text-sm text-white/75 leading-relaxed">
                   <strong className="text-white/80">Estudio Experiencia — Tour Digitales 2026</strong> was
                   commissioned to understand real end-to-end shopping flows in two key markets. Sessions
                   were conducted as moderated Digital Tours — guided shopping tasks performed by
@@ -258,7 +258,7 @@ export default function EcommerceWMPage() {
               <div className="glass rounded-3xl p-8 h-full">
                 <div className="text-3xl mb-4">📍</div>
                 <h3 className="font-semibold text-white mb-3">Two Markets, Two Stories</h3>
-                <p className="text-sm text-white/55 leading-relaxed">
+                <p className="text-sm text-white/75 leading-relaxed">
                   Costa Rica (9 sessions) and Guatemala (7 sessions) painted starkly different pictures.
                   While GT users showed relatively positive satisfaction (CSAT 8.1), CR users averaged
                   only <strong className="text-white/80">5.1/10</strong> — a full{' '}
@@ -275,7 +275,7 @@ export default function EcommerceWMPage() {
       {/* ══════════════════════════════════════════════════════════
           CSAT RESULTS (moved up — impact first)
       ══════════════════════════════════════════════════════════ */}
-      <section className="py-24 px-6" style={{ background: 'rgba(3,132,213,0.03)' }}>
+      <section id="impact" className="py-24 px-6" style={{ background: 'rgba(3,132,213,0.03)' }}>
         <div className="max-w-5xl mx-auto">
           <Reveal>
             <div className="flex items-center gap-3 mb-4">
@@ -287,7 +287,7 @@ export default function EcommerceWMPage() {
             <h2 className="font-display text-3xl md:text-4xl font-bold mb-4">
               The satisfaction gap
             </h2>
-            <p className="text-white/50 mb-12 max-w-2xl">
+            <p className="text-white/70 mb-12 max-w-2xl">
               Overall Walmart CA CSAT: <strong className="text-white">6.4/10</strong> against a
               competitive benchmark of <strong style={{ color: HIGHLIGHT }}>8.9/10</strong>. The split
               between markets tells the real story.
@@ -308,15 +308,15 @@ export default function EcommerceWMPage() {
                 </div>
                 <div className="space-y-3 text-sm">
                   <div className="flex justify-between">
-                    <span className="text-white/55">Repurchase intent (high)</span>
+                    <span className="text-white/75">Repurchase intent (high)</span>
                     <span className="text-red-400 font-semibold">11%</span>
                   </div>
                   <div className="flex justify-between">
-                    <span className="text-white/55">Repurchase intent (low)</span>
+                    <span className="text-white/75">Repurchase intent (low)</span>
                     <span className="text-red-400 font-semibold">56%</span>
                   </div>
                   <div className="flex justify-between">
-                    <span className="text-white/55">Gap vs benchmark</span>
+                    <span className="text-white/75">Gap vs benchmark</span>
                     <span className="text-red-400 font-semibold">−3.8 pts</span>
                   </div>
                 </div>
@@ -336,15 +336,15 @@ export default function EcommerceWMPage() {
                 </div>
                 <div className="space-y-3 text-sm">
                   <div className="flex justify-between">
-                    <span className="text-white/55">Repurchase intent (high)</span>
+                    <span className="text-white/75">Repurchase intent (high)</span>
                     <span className="text-green-400 font-semibold">57%</span>
                   </div>
                   <div className="flex justify-between">
-                    <span className="text-white/55">Repurchase intent (low)</span>
+                    <span className="text-white/75">Repurchase intent (low)</span>
                     <span className="text-green-400 font-semibold">0%</span>
                   </div>
                   <div className="flex justify-between">
-                    <span className="text-white/55">Gap vs benchmark</span>
+                    <span className="text-white/75">Gap vs benchmark</span>
                     <span className="text-green-400 font-semibold">−0.8 pts</span>
                   </div>
                 </div>
@@ -370,7 +370,7 @@ export default function EcommerceWMPage() {
               </div>
               <div className="flex justify-between mt-2 text-xs text-white/35">
                 <span>0</span>
-                <span className="text-white/50">Benchmark: 8.9 ▲</span>
+                <span className="text-white/70">Benchmark: 8.9 ▲</span>
                 <span>10</span>
               </div>
             </div>
@@ -391,7 +391,7 @@ export default function EcommerceWMPage() {
       {/* ══════════════════════════════════════════════════════════
           METHODOLOGY
       ══════════════════════════════════════════════════════════ */}
-      <section className="py-24 px-6" style={{ background: 'rgba(251,191,36,0.03)' }}>
+      <details className="editorial-detail" id="method"><summary>Research and process details</summary><section className="py-24 px-6" style={{ background: 'rgba(251,191,36,0.03)' }}>
         <div className="max-w-5xl mx-auto">
           <Reveal>
             <div className="flex items-center gap-3 mb-4">
@@ -471,7 +471,7 @@ export default function EcommerceWMPage() {
                   </div>
                   <div className="grid grid-cols-3 gap-2 mt-3">
                     {['✓ Quality OK', '✓ Prices OK', '⚠ 1 incomplete order'].map((r) => (
-                      <div key={r} className="text-xs text-white/50 bg-white/05 rounded-lg px-2 py-1.5 text-center">
+                      <div key={r} className="text-xs text-white/70 bg-white/05 rounded-lg px-2 py-1.5 text-center">
                         {r}
                       </div>
                     ))}
@@ -481,12 +481,12 @@ export default function EcommerceWMPage() {
             </Reveal>
           </div>
         </div>
-      </section>
+      </section></details>
 
       {/* ══════════════════════════════════════════════════════════
           CRITICAL BUGS
       ══════════════════════════════════════════════════════════ */}
-      <section className="py-24 px-6" style={{ background: 'rgba(239,68,68,0.03)' }}>
+      <section id="findings" className="py-24 px-6" style={{ background: 'rgba(239,68,68,0.03)' }}>
         <div className="max-w-5xl mx-auto">
           <Reveal>
             <div className="flex items-center gap-3 mb-4">
@@ -498,7 +498,7 @@ export default function EcommerceWMPage() {
             <h2 className="font-display text-3xl md:text-4xl font-bold mb-4">
               4 bugs blocking purchase completion
             </h2>
-            <p className="text-white/50 mb-12 max-w-2xl">
+            <p className="text-white/70 mb-12 max-w-2xl">
               The Digital Tours identified four technical checkout failures that contributed to observed friction.
             </p>
           </Reveal>
@@ -568,7 +568,7 @@ export default function EcommerceWMPage() {
       {/* ══════════════════════════════════════════════════════════
           COMPETITIVE BENCHMARK
       ══════════════════════════════════════════════════════════ */}
-      <section className="py-24 px-6">
+      <section id="benchmark" className="py-24 px-6">
         <div className="max-w-5xl mx-auto">
           <Reveal>
             <div className="flex items-center gap-3 mb-4">
@@ -580,7 +580,7 @@ export default function EcommerceWMPage() {
             <h2 className="font-display text-3xl md:text-4xl font-bold mb-4">
               How the market compares
             </h2>
-            <p className="text-white/50 mb-10 max-w-2xl">
+            <p className="text-white/70 mb-10 max-w-2xl">
               Sessions evaluated Walmart CA against regional and global ecommerce players
               across the same Digital Tour task flow and CSAT methodology.
             </p>
@@ -608,7 +608,7 @@ export default function EcommerceWMPage() {
       {/* ══════════════════════════════════════════════════════════
           IMPACT & RECOMMENDATIONS
       ══════════════════════════════════════════════════════════ */}
-      <section className="py-24 px-6" style={{ background: 'rgba(251,191,36,0.03)' }}>
+      <section id="roadmap" className="py-24 px-6" style={{ background: 'rgba(251,191,36,0.03)' }}>
         <div className="max-w-5xl mx-auto">
           <Reveal>
             <div className="flex items-center gap-3 mb-4">
@@ -674,19 +674,19 @@ export default function EcommerceWMPage() {
               <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
                 <div className="text-center">
                   <div className="font-display font-bold text-2xl mb-1" style={{ color: HIGHLIGHT }}>CSAT</div>
-                  <div className="text-xs text-white/50">CR satisfaction trend</div>
+                  <div className="text-xs text-white/70">CR satisfaction trend</div>
                 </div>
                 <div className="text-center">
                   <div className="font-display font-bold text-2xl text-green-400 mb-1">Repurchase</div>
-                  <div className="text-xs text-white/50">CR repurchase intent trend</div>
+                  <div className="text-xs text-white/70">CR repurchase intent trend</div>
                 </div>
                 <div className="text-center">
                   <div className="font-display font-bold text-2xl mb-1" style={{ color: HIGHLIGHT }}>0</div>
-                  <div className="text-xs text-white/50">Target: checkout abandonments from bugs</div>
+                  <div className="text-xs text-white/70">Target: checkout abandonments from bugs</div>
                 </div>
                 <div className="text-center">
                   <div className="font-display font-bold text-2xl mb-1" style={{ color: HIGHLIGHT }}>16/16</div>
-                  <div className="text-xs text-white/50">Baseline: sessions affected by discount issue</div>
+                  <div className="text-xs text-white/70">Baseline: sessions affected by discount issue</div>
                 </div>
               </div>
             </div>
@@ -697,7 +697,7 @@ export default function EcommerceWMPage() {
       {/* ══════════════════════════════════════════════════════════
           LEARNINGS
       ══════════════════════════════════════════════════════════ */}
-      <section className="py-24 px-6">
+      <details className="editorial-detail" id="reflection"><summary>Additional reflections</summary><section className="py-24 px-6">
         <div className="max-w-5xl mx-auto">
           <Reveal>
             <div className="flex items-center gap-3 mb-4">
@@ -709,7 +709,7 @@ export default function EcommerceWMPage() {
             <h2 className="font-display text-3xl md:text-4xl font-bold mb-4">
               What this study taught me
             </h2>
-            <p className="text-white/50 mb-12 max-w-2xl">
+            <p className="text-white/70 mb-12 max-w-2xl">
               Running research at this scale — live sessions, two markets, real checkout flows — surfaced things a survey would never catch.
             </p>
           </Reveal>
@@ -739,18 +739,18 @@ export default function EcommerceWMPage() {
                     <span className="w-1.5 h-1.5 rounded-full mt-2 shrink-0" style={{ background: HIGHLIGHT }} />
                     <h3 className="font-semibold text-white text-sm leading-snug">{item.title}</h3>
                   </div>
-                  <p className="text-xs text-white/55 leading-relaxed pl-4">{item.body}</p>
+                  <p className="text-xs text-white/75 leading-relaxed pl-4">{item.body}</p>
                 </div>
               </Reveal>
             ))}
           </div>
         </div>
-      </section>
+      </section></details>
 
       {/* ══════════════════════════════════════════════════════════
           NDA NOTICE
       ══════════════════════════════════════════════════════════ */}
-      <section className="py-24 px-6" style={{ background: 'rgba(255,255,255,0.01)' }}>
+      <section id="contact" className="py-24 px-6" style={{ background: 'rgba(255,255,255,0.01)' }}>
         <div className="max-w-5xl mx-auto">
           <Reveal>
             <div
@@ -771,7 +771,7 @@ export default function EcommerceWMPage() {
                   <h2 className="font-display text-xl font-semibold text-white mb-3">
                     Protected under NDA
                   </h2>
-                  <p className="text-sm text-white/50 leading-relaxed max-w-2xl">
+                  <p className="text-sm text-white/70 leading-relaxed max-w-2xl">
                     Due to legal and privacy arrangements established in the Walmart employment contract,
                     the full research report, session recordings, raw data, and internal analysis
                     documentation cannot be shared publicly. The findings presented on this page
@@ -787,7 +787,7 @@ export default function EcommerceWMPage() {
       {/* ══════════════════════════════════════════════════════════
           CTA — Next project
       ══════════════════════════════════════════════════════════ */}
-      <section className="py-24 px-6">
+      <section id="next" className="py-24 px-6">
         <div className="max-w-5xl mx-auto">
           <Reveal>
             <NextProject currentId="ecommerce-wm" />
@@ -798,7 +798,7 @@ export default function EcommerceWMPage() {
       <footer className="border-t border-white/[0.06] py-8 px-6">
         <div className="max-w-5xl mx-auto flex items-center justify-between">
           <p className="text-[13px] text-white/30 font-display tracking-wide">© 2026 JP Campos</p>
-          <Link href="/" className="text-[13px] text-white/30 hover:text-white/60 transition-colors">← Back to work</Link>
+          <Link href="/#projects" className="text-[13px] text-white/30 hover:text-white/60 transition-colors">← Back to work</Link>
         </div>
       </footer>
     </main>
