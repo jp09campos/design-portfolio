@@ -153,7 +153,7 @@ export default function CECOAppCaseStudy() {
 
 
       {/* ── Context ── */}
-      <section id="context" className="py-24">
+      <details id="context" className="editorial-detail"><summary>Project context and constraints</summary><section  className="py-24">
         <div className="max-w-7xl mx-auto px-6">
           <Reveal>
             <div className="flex items-center gap-3 mb-4">
@@ -176,7 +176,7 @@ export default function CECOAppCaseStudy() {
             </div>
           </Reveal>
         </div>
-      </section>
+      </section></details>
 
       {/* ── Impact ── */}
       <section id="impact" className="py-20 border-t border-white/06">
