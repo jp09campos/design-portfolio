@@ -158,7 +158,7 @@ export default function OneDeskCaseStudy() {
 
 
       {/* ── Context ── */}
-      <section id="context" className="py-24">
+      <details id="context" className="editorial-detail"><summary>Project context and constraints</summary><section  className="py-24">
         <div className="max-w-7xl mx-auto px-6">
           <Reveal>
             <div className="flex items-center gap-3 mb-4">
@@ -199,7 +199,7 @@ export default function OneDeskCaseStudy() {
             </div>
           </Reveal>
         </div>
-      </section>
+      </section></details>
 
       {/* ── Impact ── */}
       <section id="impact" className="py-20 border-t border-white/06">
@@ -290,7 +290,7 @@ export default function OneDeskCaseStudy() {
       </section>
 
       {/* ── Challenge ── */}
-      <section id="challenge" className="py-20 border-t border-white/06">
+      <details id="challenge" className="editorial-detail"><summary>Module scope and access rules</summary><section  className="py-20 border-t border-white/06">
         <div className="max-w-7xl mx-auto px-6">
           <div className="grid md:grid-cols-2 gap-16 items-start">
             <Reveal>
@@ -341,7 +341,7 @@ export default function OneDeskCaseStudy() {
             </Reveal>
           </div>
         </div>
-      </section>
+      </section></details>
 
       {/* ── Methodology ── */}
       <details className="editorial-detail" id="method"><summary>Research and process details</summary><section className="py-20 border-t border-white/06">
