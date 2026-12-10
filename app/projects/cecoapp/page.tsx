@@ -351,7 +351,7 @@ export default function CECOAppCaseStudy() {
               </Reveal>
             ))}
           </div>
-        </div>
+        <article className="story-visual"><div className="story-copy"><h3 className="font-display font-semibold">Shopping experience</h3><p>The prototype brings discovery, purchasing and post-purchase support into one mobile experience.</p><p className="mt-3 text-xs">Select a screen to inspect the prototype.</p></div><div className="story-media">{GALLERY_IMAGES.slice(0,3).map((img,i)=><button key={img.src} type="button" onClick={()=>openLightbox(i+0)} aria-label={'Enlarge '+img.alt}><Image src={img.src} alt={img.alt} width={390} height={844} className="w-full h-auto"/></button>)}</div></article><article className="story-visual"><div className="story-copy"><h3 className="font-display font-semibold">Beyond the transaction</h3><p>The remaining interface views illustrate the wider experience, including the community and support direction.</p><p className="mt-3 text-xs">Select a screen to inspect the prototype.</p></div><div className="story-media">{GALLERY_IMAGES.slice(3,6).map((img,i)=><button key={img.src} type="button" onClick={()=>openLightbox(i+3)} aria-label={'Enlarge '+img.alt}><Image src={img.src} alt={img.alt} width={390} height={844} className="w-full h-auto"/></button>)}</div></article></div>
       </section>
 
       {/* ── Design Decision ── */}
@@ -398,28 +398,7 @@ export default function CECOAppCaseStudy() {
       </section></div>
 
       {/* ── Gallery ── */}
-      <section id="gallery" className="py-20 border-t border-white/06">
-        <div className="max-w-7xl mx-auto px-6">
-          <Reveal>
-            <div className="flex items-center gap-3 mb-4">
-              <span className="w-6 h-px" style={{ background: accent }} />
-              <span className="text-xs font-semibold tracking-widest uppercase" style={{ color: accent }}>Screens</span>
-            </div>
-            <h2 className="font-display text-3xl md:text-4xl font-bold text-white mb-10">All screens</h2>
-          </Reveal>
-          <Reveal delay={0.05}>
-            <div style={{ columns: 3, columnGap: '15px' }} className="[column-count:2] md:[column-count:3]">
-              {GALLERY_IMAGES.map((img, i) => (
-                <div key={img.src} style={{ marginBottom: '15px', breakInside: 'avoid', display: 'inline-block', width: '100%' }}>
-                  <motion.button onClick={() => openLightbox(i)} className="w-full block cursor-zoom-in group" whileHover={{ opacity: 0.85 }} transition={{ duration: 0.2 }}>
-                    <Image src={img.src} alt={img.alt} width={390} height={844} className="w-full h-auto" />
-                  </motion.button>
-                </div>
-              ))}
-            </div>
-          </Reveal>
-        </div>
-      </section>
+      
 
       {/* ── Learnings ── */}
       <details className="editorial-detail" id="reflection"><summary>Additional reflections</summary><section className="py-20 border-t border-white/06">
