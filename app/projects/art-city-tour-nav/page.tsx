@@ -172,7 +172,7 @@ export default function ArtCityTourNavCaseStudy() {
       </section><section id="case-summary" className="editorial-summary max-w-7xl mx-auto px-6 py-12"><p className="text-xs uppercase tracking-widest text-sky-300">Executive summary · Academic project · Mobile UX</p><h2 className="font-display text-3xl md:text-4xl font-bold mt-4 mb-8">Put critical navigation one tap away</h2><div className="grid md:grid-cols-3 gap-6"><article className="border-t border-white/20 pt-4"><h3 className="text-sm font-semibold text-sky-300 mb-3">Challenge</h3><p className="text-white/85 leading-relaxed">Visitors needed transport and orientation information while moving through a nighttime event.</p></article><article className="border-t border-white/20 pt-4"><h3 className="text-sm font-semibold text-sky-300 mb-3">Design response</h3><p className="text-white/85 leading-relaxed">Prioritized bus stops, times and directions; paper testing informed icon changes and high-contrast UI.</p></article><article className="border-t border-white/20 pt-4"><h3 className="text-sm font-semibold text-sky-300 mb-3">Evidence & status</h3><p className="text-white/85 leading-relaxed">15 paper-prototype testers; zero failures on reported high-frequency tasks, not live-event outcomes.</p></article></div></section>
 
       {/* Context */}
-      <section id="context" className="py-24">
+      <details id="context" className="editorial-detail"><summary>Project context and constraints</summary><section  className="py-24">
         <div className="max-w-7xl mx-auto px-6">
           <div className="grid md:grid-cols-2 gap-16 items-start">
             <Reveal>
@@ -219,7 +219,7 @@ export default function ArtCityTourNavCaseStudy() {
             </Reveal>
           </div>
         </div>
-      </section>
+      </section></details>
 
       {/* Impact (moved up) */}
       <section id="impact" className="py-20 border-t border-white/06">
@@ -432,7 +432,7 @@ export default function ArtCityTourNavCaseStudy() {
           <div className="space-y-16 mb-10">
             {/* Transport */}
             <Reveal delay={0.05}>
-              <div className="grid md:grid-cols-2 gap-10 items-center">
+              <div className="story-visual">
                 <div>
                   <div className="flex items-center gap-3 mb-4">
                     <span className="text-2xl">🚌</span>
@@ -448,7 +448,7 @@ export default function ArtCityTourNavCaseStudy() {
                     ))}
                   </ul>
                 </div>
-                <div className="overflow-hidden">
+                <div className="story-media overflow-hidden">
                   <Image src="/art-city-tour-media-files/mockup-2.png" alt="Transport section" width={390} height={844} className="w-full h-auto" />
                 </div>
               </div>
@@ -456,8 +456,8 @@ export default function ArtCityTourNavCaseStudy() {
 
             {/* Routes */}
             <Reveal delay={0.05}>
-              <div className="grid md:grid-cols-2 gap-10 items-center">
-                <div className="md:order-2">
+              <div className="story-visual">
+                <div className="story-copy">
                   <div className="flex items-center gap-3 mb-4">
                     <span className="text-2xl">🗺️</span>
                     <h3 className="font-display font-bold text-white text-xl">Routes</h3>
@@ -472,7 +472,7 @@ export default function ArtCityTourNavCaseStudy() {
                     ))}
                   </ul>
                 </div>
-                <div className="md:order-1 overflow-hidden">
+                <div className="story-media overflow-hidden">
                   <Image src="/art-city-tour-media-files/mockup-3.png" alt="Routes section" width={390} height={844} className="w-full h-auto" />
                 </div>
               </div>
@@ -480,7 +480,7 @@ export default function ArtCityTourNavCaseStudy() {
 
             {/* Friends */}
             <Reveal delay={0.05}>
-              <div className="grid md:grid-cols-2 gap-10 items-center">
+              <div className="story-visual">
                 <div>
                   <div className="flex items-center gap-3 mb-4">
                     <span className="text-2xl">👥</span>
@@ -496,7 +496,7 @@ export default function ArtCityTourNavCaseStudy() {
                     ))}
                   </ul>
                 </div>
-                <div className="overflow-hidden">
+                <div className="story-media overflow-hidden">
                   <Image src="/art-city-tour-media-files/mockup-4.png" alt="Friends section" width={390} height={844} className="w-full h-auto" />
                 </div>
               </div>
