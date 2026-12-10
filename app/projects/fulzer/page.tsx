@@ -189,7 +189,7 @@ export default function FulzerCaseStudy() {
       </section><section id="case-summary" className="editorial-summary max-w-7xl mx-auto px-6 py-12"><p className="text-xs uppercase tracking-widest text-sky-300">Executive summary · Industrial Design · Physical product</p><h2 className="font-display text-3xl md:text-4xl font-bold mt-4 mb-8">Improve kitchen ergonomics within a fixed footprint</h2><div className="grid md:grid-cols-3 gap-6"><article className="border-t border-white/20 pt-4"><h3 className="text-sm font-semibold text-sky-300 mb-3">Challenge</h3><p className="text-white/85 leading-relaxed">Food truck workers faced constrained movement and improvised workstations.</p></article><article className="border-t border-white/20 pt-4"><h3 className="text-sm font-semibold text-sky-300 mb-3">Design response</h3><p className="text-white/85 leading-relaxed">Adjustable modular stainless-steel furniture, sliding doors and simple mechanisms addressed ergonomic and manufacturing constraints.</p></article><article className="border-t border-white/20 pt-4"><h3 className="text-sm font-semibold text-sky-300 mb-3">Evidence & status</h3><p className="text-white/85 leading-relaxed">Design proposal supported by ergonomic analysis; production impact not established here.</p></article></div></section>
 
       {/* Context */}
-      <section id="context" className="py-24">
+      <details id="context" className="editorial-detail"><summary>Project context and constraints</summary><section  className="py-24">
         <div className="max-w-7xl mx-auto px-6">
           <div className="grid md:grid-cols-2 gap-16 items-start">
             <Reveal>
@@ -230,7 +230,7 @@ export default function FulzerCaseStudy() {
             </div>
           </Reveal>
         </div>
-      </section>
+      </section></details>
 
       {/* Impact */}
       <section id="impact" className="py-20 border-t border-white/06">
@@ -553,14 +553,14 @@ export default function FulzerCaseStudy() {
             ))}
           </div>
           <Reveal delay={0.15}>
-            <div className="grid md:grid-cols-2 gap-4 mt-8">
+            <div className="story-visual"><div className="story-copy"><h3>Designed for manufacture and daily use</h3><p>The technical drawing and furniture render connect the adjustable mechanism, modular assembly and sanitary surfaces to the physical proposal.</p></div><div className="story-media">
               <div className="bg-white rounded-2xl p-6 overflow-hidden">
                 <Image src="/fulzer-media-files/graphic-4.svg" alt="Fulzer technical drawing" width={1200} height={900} className="w-full h-auto" />
               </div>
               <div className="overflow-hidden">
                 <Image src="/fulzer-media-files/mockup-4.png" alt="Fulzer furniture prototype" width={1200} height={900} className="w-full h-auto" />
               </div>
-            </div>
+            </div></div>
           </Reveal>
         </div>
       </section>
