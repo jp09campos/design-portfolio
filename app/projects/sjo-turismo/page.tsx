@@ -288,7 +288,7 @@ export default function SJOTurismoCaseStudy() {
               </div>
             </Reveal>
           </div>
-        </div>
+        <article className="story-visual"><div className="story-copy"><h3 className="font-display font-semibold">A coherent cultural experience</h3><p>Atomic Design and Material Design establish a common visual language for the redesigned app.</p><p className="mt-3 text-xs">Select a screen to inspect the prototype.</p></div><div className="story-media">{GALLERY_IMAGES.slice(1,4).map((img,i)=><button key={img.src} type="button" onClick={()=>openLightbox(i+1)} aria-label={'Enlarge '+img.alt}><Image src={img.src} alt={img.alt} width={390} height={844} className="w-full h-auto"/></button>)}</div></article><article className="story-visual"><div className="story-copy"><h3 className="font-display font-semibold">Navigation and discovery</h3><p>The prototype translates research into a consistent experience for exploring cultural content and routes.</p><p className="mt-3 text-xs">Select a screen to inspect the prototype.</p></div><div className="story-media">{GALLERY_IMAGES.slice(4,7).map((img,i)=><button key={img.src} type="button" onClick={()=>openLightbox(i+4)} aria-label={'Enlarge '+img.alt}><Image src={img.src} alt={img.alt} width={390} height={844} className="w-full h-auto"/></button>)}</div></article></div>
       </section>
 
       {/* Category Prioritization */}
@@ -389,25 +389,7 @@ export default function SJOTurismoCaseStudy() {
       </section></details>
 
       {/* Gallery */}
-      <section id="gallery" className="py-20 border-t border-white/06">
-        <div className="max-w-7xl mx-auto px-6">
-          <Reveal>
-            <div className="flex items-center gap-3 mb-4"><span className="w-6 h-px" style={{ background: accent }} /><span className="text-xs font-semibold tracking-widest uppercase" style={{ color: accent }}>Screens</span></div>
-            <h2 className="font-display text-3xl md:text-4xl font-bold text-white mb-10">All screens</h2>
-          </Reveal>
-          <Reveal delay={0.05}>
-            <div className="columns-2 md:columns-3 lg:columns-4" style={{ columnGap: '15px' }}>
-              {GALLERY_IMAGES.map((img, i) => (
-                <div key={img.src} style={{ marginBottom: '15px', breakInside: 'avoid', display: 'inline-block', width: '100%' }}>
-                  <motion.button onClick={() => openLightbox(i)} className="w-full block cursor-zoom-in group" whileHover={{ opacity: 0.85 }} transition={{ duration: 0.2 }}>
-                    <Image src={img.src} alt={img.alt} width={390} height={844} className="w-full h-auto" />
-                  </motion.button>
-                </div>
-              ))}
-            </div>
-          </Reveal>
-        </div>
-      </section>
+      
 
       {/* CTA */}
       <section id="contact" className="py-20 border-t border-white/08">
