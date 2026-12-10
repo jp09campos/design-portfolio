@@ -226,7 +226,7 @@ export default function EcommerceWMPage() {
       {/* ══════════════════════════════════════════════════════════
           CONTEXT
       ══════════════════════════════════════════════════════════ */}
-      <section id="context" className="py-24 px-6">
+      <details id="context" className="editorial-detail"><summary>Project context and constraints</summary><section  className="py-24 px-6">
         <div className="max-w-5xl mx-auto">
           <Reveal>
             <div className="flex items-center gap-3 mb-4">
@@ -270,7 +270,7 @@ export default function EcommerceWMPage() {
             </Reveal>
           </div>
         </div>
-      </section>
+      </section></details>
 
       {/* ══════════════════════════════════════════════════════════
           CSAT RESULTS (moved up — impact first)
@@ -568,7 +568,7 @@ export default function EcommerceWMPage() {
       {/* ══════════════════════════════════════════════════════════
           COMPETITIVE BENCHMARK
       ══════════════════════════════════════════════════════════ */}
-      <section id="benchmark" className="py-24 px-6">
+      <details id="benchmark" className="editorial-detail"><summary>Competitive benchmark details</summary><section  className="py-24 px-6">
         <div className="max-w-5xl mx-auto">
           <Reveal>
             <div className="flex items-center gap-3 mb-4">
@@ -603,7 +603,7 @@ export default function EcommerceWMPage() {
             </div>
           </Reveal>
         </div>
-      </section>
+      </section></details>
 
       {/* ══════════════════════════════════════════════════════════
           IMPACT & RECOMMENDATIONS
