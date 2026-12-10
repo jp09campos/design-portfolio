@@ -150,7 +150,7 @@ export default function SJOTurismoCaseStudy() {
       </section><section id="case-summary" className="editorial-summary max-w-7xl mx-auto px-6 py-12"><p className="text-xs uppercase tracking-widest text-sky-300">Executive summary · UX/UI Designer · TEC and Municipalidad de San José</p><h2 className="font-display text-3xl md:text-4xl font-bold mt-4 mb-8">Make cultural discovery faster</h2><div className="grid md:grid-cols-3 gap-6"><article className="border-t border-white/20 pt-4"><h3 className="text-sm font-semibold text-sky-300 mb-3">Challenge</h3><p className="text-white/85 leading-relaxed">The existing APK made cultural content and routes difficult to locate.</p></article><article className="border-t border-white/20 pt-4"><h3 className="text-sm font-semibold text-sky-300 mb-3">Design response</h3><p className="text-white/85 leading-relaxed">Survey-based content ordering, icon validation and Atomic Design informed a redesigned prototype and Scrum handoff.</p></article><article className="border-t border-white/20 pt-4"><h3 className="text-sm font-semibold text-sky-300 mb-3">Evidence & status</h3><p className="text-white/85 leading-relaxed">Museum-route download fell from 2:44 to 1:09 in prototype testing (58% reduction).</p></article></div></section>
 
       {/* Context */}
-      <section id="context" className="py-24">
+      <details id="context" className="editorial-detail"><summary>Project context and constraints</summary><section  className="py-24">
         <div className="max-w-7xl mx-auto px-6">
           <div className="grid md:grid-cols-2 gap-16 items-start">
             <Reveal>
@@ -192,7 +192,7 @@ export default function SJOTurismoCaseStudy() {
             </Reveal>
           </div>
         </div>
-      </section>
+      </section></details>
 
       {/* Impact */}
       <section id="impact" className="py-20 border-t border-white/06">
