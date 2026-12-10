@@ -34,8 +34,8 @@ function Lightbox({ images, activeIndex, onClose }: { images: { src: string; alt
         transition={{ duration: 0.25 }} className="relative max-w-xs sm:max-w-sm md:max-w-md w-full mx-6" onClick={e => e.stopPropagation()}>
         <Image src={images[current].src} alt={images[current].alt} width={390} height={844} className="w-full h-auto" />
       </motion.div>
-      <button onClick={e => { e.stopPropagation(); prev() }} className="absolute left-4 top-1/2 -translate-y-1/2 w-10 h-10 flex items-center justify-center rounded-full border border-white/15 text-white/50 hover:text-white hover:border-white/40 transition-colors">←</button>
-      <button onClick={e => { e.stopPropagation(); next() }} className="absolute right-4 top-1/2 -translate-y-1/2 w-10 h-10 flex items-center justify-center rounded-full border border-white/15 text-white/50 hover:text-white hover:border-white/40 transition-colors">→</button>
+      <button onClick={e => { e.stopPropagation(); prev() }} className="absolute left-4 top-1/2 -translate-y-1/2 w-10 h-10 flex items-center justify-center rounded-full border border-white/15 text-white/70 hover:text-white hover:border-white/40 transition-colors">←</button>
+      <button onClick={e => { e.stopPropagation(); next() }} className="absolute right-4 top-1/2 -translate-y-1/2 w-10 h-10 flex items-center justify-center rounded-full border border-white/15 text-white/70 hover:text-white hover:border-white/40 transition-colors">→</button>
     </motion.div>
   )
 }
@@ -61,7 +61,7 @@ function PhaseStep({ number, title, activities, result }: { number: string; titl
       </div>
       <div className="flex-1">
         <h3 className="font-display font-bold text-white text-lg mb-3">{title}</h3>
-        <ul className="space-y-2 mb-4">{activities.map((a, i) => (<li key={i} className="flex items-start gap-2 text-sm text-white/55"><span className="w-1.5 h-1.5 rounded-full mt-1.5 shrink-0" style={{ background: accent }} />{a}</li>))}</ul>
+        <ul className="space-y-2 mb-4">{activities.map((a, i) => (<li key={i} className="flex items-start gap-2 text-sm text-white/75"><span className="w-1.5 h-1.5 rounded-full mt-1.5 shrink-0" style={{ background: accent }} />{a}</li>))}</ul>
         <div className="glass rounded-xl p-4 border border-white/[0.08]">
           <p className="text-xs font-semibold tracking-widest uppercase mb-1.5" style={{ color: accent }}>Result</p>
           <p className="text-sm text-white/60 leading-relaxed">{result}</p>
@@ -74,7 +74,7 @@ function PhaseStep({ number, title, activities, result }: { number: string; titl
 function StatBar({ label, pct }: { label: string; pct: number }) {
   return (
     <div className="flex items-center gap-3">
-      <span className="text-xs text-white/50 w-28 shrink-0">{label}</span>
+      <span className="text-xs text-white/70 w-28 shrink-0">{label}</span>
       <div className="flex-1 h-2 rounded-full bg-white/08 overflow-hidden">
         <motion.div initial={{ width: 0 }} whileInView={{ width: `${pct}%` }} viewport={{ once: true }} transition={{ duration: 0.9, ease: 'easeOut' }} className="h-full rounded-full" style={{ background: 'rgba(200,200,200,0.45)' }} />
       </div>
@@ -107,11 +107,11 @@ export default function SJOTurismoCaseStudy() {
   return (
     <div className="relative min-h-screen bg-[#080808] text-[#efefef] overflow-x-hidden">
       <motion.div initial={{ opacity: 0, x: -20 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.5 }} className="fixed top-6 left-6 z-50">
-        <Link href="/" className="inline-flex items-center gap-2 text-[13px] text-white/40 hover:text-white/80 transition-colors duration-300">← Back to work</Link>
+        <Link href="/#projects" className="inline-flex items-center gap-2 text-[13px] text-white/40 hover:text-white/80 transition-colors duration-300">← Back to work</Link>
       </motion.div>
 
       {/* Hero */}
-      <section ref={heroRef} className="relative min-h-screen flex items-end pt-20 md:pt-0 pb-20 overflow-hidden">
+      <section ref={heroRef} className="relative min-h-[60vh] flex items-end pt-24 pb-12 overflow-hidden">
         <div className="absolute inset-0 pointer-events-none" style={{ background: 'radial-gradient(ellipse at center, transparent 45%, rgba(8,8,8,0.7) 100%)' }} />
         <motion.div style={{ y: heroY }} className="relative max-w-7xl mx-auto px-6 w-full">
           <div className="grid md:grid-cols-[1fr_3fr] gap-10 items-end">
@@ -125,12 +125,12 @@ export default function SJOTurismoCaseStudy() {
               <motion.h1 initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.2 }} className="font-display text-5xl md:text-7xl lg:text-8xl font-bold leading-[0.95] mb-6">
                 SJO Turismo<br /><span className="text-white/45">App Redesign</span>
               </motion.h1>
-              <motion.p initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.3 }} className="text-white/50 text-lg mb-8 max-w-2xl">
+              <motion.p initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.3 }} className="text-white/70 text-lg mb-8 max-w-2xl">
                 UX redesign of the SJO Turismo app for the Centro Histórico de San José — a collaboration between the Instituto Tecnológico de Costa Rica and the Municipalidad de San José.
               </motion.p>
               <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.35 }} className="flex flex-wrap gap-3 mb-10">
                 {['Mobile UX', 'UX Research', 'Atomic Design', 'Material Design', 'San José · CR', 'Academic Project'].map((tag) => (
-                  <span key={tag} className="px-3 py-1.5 rounded-full text-xs text-white/50 glass border border-white/08">{tag}</span>
+                  <span key={tag} className="px-3 py-1.5 rounded-full text-xs text-white/70 glass border border-white/08">{tag}</span>
                 ))}
               </motion.div>
               <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.45 }} className="grid grid-cols-2 gap-4">
@@ -147,10 +147,10 @@ export default function SJOTurismoCaseStudy() {
             </motion.div>
           </div>
         </motion.div>
-      </section>
+      </section><section id="case-summary" className="editorial-summary max-w-7xl mx-auto px-6 py-12"><p className="text-xs uppercase tracking-widest text-sky-300">Executive summary · UX/UI Designer · TEC and Municipalidad de San José</p><h2 className="font-display text-3xl md:text-4xl font-bold mt-4 mb-8">Make cultural discovery faster</h2><div className="grid md:grid-cols-3 gap-6"><article className="border-t border-white/20 pt-4"><h3 className="text-sm font-semibold text-sky-300 mb-3">Challenge</h3><p className="text-white/85 leading-relaxed">The existing APK made cultural content and routes difficult to locate.</p></article><article className="border-t border-white/20 pt-4"><h3 className="text-sm font-semibold text-sky-300 mb-3">Design response</h3><p className="text-white/85 leading-relaxed">Survey-based content ordering, icon validation and Atomic Design informed a redesigned prototype and Scrum handoff.</p></article><article className="border-t border-white/20 pt-4"><h3 className="text-sm font-semibold text-sky-300 mb-3">Evidence & status</h3><p className="text-white/85 leading-relaxed">Museum-route download fell from 2:44 to 1:09 in prototype testing (58% reduction).</p></article></div></section>
 
       {/* Context */}
-      <section className="py-24">
+      <details id="context" className="editorial-detail"><summary>Project context and constraints</summary><section  className="py-24">
         <div className="max-w-7xl mx-auto px-6">
           <div className="grid md:grid-cols-2 gap-16 items-start">
             <Reveal>
@@ -184,7 +184,7 @@ export default function SJOTurismoCaseStudy() {
                   <p className="text-xs font-semibold tracking-widest uppercase text-white/30 mb-3">Tools</p>
                   <div className="flex flex-wrap gap-2">
                     {['Figma', 'Google Forms', 'Material Design', 'Atomic Design', 'SCRUM'].map((tool) => (
-                      <span key={tool} className="px-2.5 py-1 rounded-full text-xs text-white/50 bg-white/04 border border-white/08">{tool}</span>
+                      <span key={tool} className="px-2.5 py-1 rounded-full text-xs text-white/70 bg-white/04 border border-white/08">{tool}</span>
                     ))}
                   </div>
                 </div>
@@ -192,15 +192,15 @@ export default function SJOTurismoCaseStudy() {
             </Reveal>
           </div>
         </div>
-      </section>
+      </section></details>
 
       {/* Impact */}
-      <section className="py-20 border-t border-white/06">
+      <section id="impact" className="py-20 border-t border-white/06">
         <div className="max-w-7xl mx-auto px-6">
           <Reveal>
             <div className="flex items-center gap-3 mb-4"><span className="w-6 h-px" style={{ background: highlight }} /><span className="text-xs font-semibold tracking-widest uppercase" style={{ color: highlight }}>Impact</span></div>
             <h2 className="font-display text-3xl md:text-4xl font-bold text-white mb-4">APK vs. Prototype — task performance</h2>
-            <p className="text-white/50 text-sm max-w-xl mb-3 leading-relaxed">Participants who tested the original APK were retested on the new prototype. All tasks showed meaningful time reductions.</p>
+            <p className="text-white/70 text-sm max-w-xl mb-3 leading-relaxed">Participants who tested the original APK were retested on the new prototype. All tasks showed meaningful time reductions.</p>
             <div className="glass rounded-xl p-4 border mb-10 max-w-2xl" style={{ borderColor: `${highlight}30` }}>
               <p className="text-sm font-semibold" style={{ color: highlight }}>Downloading the Museos route dropped from 2 min 44 sec to 1 min 9 sec — a 58% improvement on a single task.</p>
             </div>
@@ -233,7 +233,7 @@ export default function SJOTurismoCaseStudy() {
               <div className="glass rounded-2xl p-6 border border-white/08">
                 <p className="text-xs font-semibold tracking-widest uppercase text-white/30 mb-2">Worst APK case</p>
                 <p className="font-display font-bold text-3xl text-rose-400 mb-1">6 min 25 sec</p>
-                <p className="text-xs text-white/50 leading-relaxed">Finding Museo Nacional when the user accidentally navigated to the map — unable to locate the information there.</p>
+                <p className="text-xs text-white/70 leading-relaxed">Finding Museo Nacional when the user accidentally navigated to the map — unable to locate the information there.</p>
               </div>
             </div>
           </Reveal>
@@ -241,7 +241,7 @@ export default function SJOTurismoCaseStudy() {
       </section>
 
       {/* Design Stages */}
-      <section className="py-20 border-t border-white/06">
+      <details className="editorial-detail" id="method"><summary>Research and process details</summary><section className="py-20 border-t border-white/06">
         <div className="max-w-7xl mx-auto px-6">
           <Reveal>
             <div className="flex items-center gap-3 mb-4"><span className="w-6 h-px" style={{ background: accent }} /><span className="text-xs font-semibold tracking-widest uppercase" style={{ color: accent }}>I Semester 2021 — Design Process</span></div>
@@ -253,10 +253,10 @@ export default function SJOTurismoCaseStudy() {
             <Reveal delay={0.2}><PhaseStep number="03" title="Usability Testing & Validation" activities={['Heuristic usability tests comparing task times: original APK vs. new prototype', '120-response survey to prioritize categories; 93-participant icon validation for "Rutas"', 'Figma Design System and prototype delivered to the computing team on June 24 for SCRUM development']} result="Task time reductions across all tasks. Design system handed off for SCRUM development." /></Reveal>
           </div>
         </div>
-      </section>
+      </section></details>
 
       {/* Design System */}
-      <section className="py-20 border-t border-white/06">
+      <section id="system" className="py-20 border-t border-white/06">
         <div className="max-w-7xl mx-auto px-6">
           <Reveal>
             <div className="flex items-center gap-3 mb-4"><span className="w-6 h-px" style={{ background: accent }} /><span className="text-xs font-semibold tracking-widest uppercase" style={{ color: accent }}>Design System</span></div>
@@ -267,7 +267,7 @@ export default function SJOTurismoCaseStudy() {
               <div className="glass rounded-2xl p-6 border border-white/08 h-full">
                 <p className="text-xs font-semibold tracking-widest uppercase text-white/30 mb-4">Methodology</p>
                 <p className="text-sm font-bold text-white mb-3">Atomic Design</p>
-                <p className="text-sm text-white/55 leading-relaxed mb-5">Atoms (colors, type, icons) → Molecules (buttons, cards) → Organisms → Templates → Pages.</p>
+                <p className="text-sm text-white/75 leading-relaxed mb-5">Atoms (colors, type, icons) → Molecules (buttons, cards) → Organisms → Templates → Pages.</p>
                 <div className="flex items-center gap-1.5 text-xs text-white/40">
                   <span className="px-2 py-1 rounded glass border border-white/08">Atoms</span><span>→</span><span className="px-2 py-1 rounded glass border border-white/08">Molecules</span><span>→</span><span className="px-2 py-1 rounded glass border border-white/08">Organisms</span>
                 </div>
@@ -288,11 +288,11 @@ export default function SJOTurismoCaseStudy() {
               </div>
             </Reveal>
           </div>
-        </div>
+        <article className="story-visual" style={{"--story-glow":'#164b4788'} as React.CSSProperties}><div className="story-copy"><h3 className="font-display font-semibold">A coherent cultural experience</h3><p>Atomic Design and Material Design establish a common visual language for the redesigned app.</p><p className="mt-3 text-xs">Select a screen to inspect the prototype.</p></div><div className="story-media">{GALLERY_IMAGES.slice(1,4).map((img,i)=><button key={img.src} type="button" onClick={()=>openLightbox(i+1)} aria-label={'Enlarge '+img.alt}><Image src={img.src} alt={img.alt} width={390} height={844} className="w-full h-auto"/></button>)}</div></article><article className="story-visual" style={{"--story-glow":'#164b4788'} as React.CSSProperties}><div className="story-copy"><h3 className="font-display font-semibold">Navigation and discovery</h3><p>The prototype translates research into a consistent experience for exploring cultural content and routes.</p><p className="mt-3 text-xs">Select a screen to inspect the prototype.</p></div><div className="story-media">{GALLERY_IMAGES.slice(4,7).map((img,i)=><button key={img.src} type="button" onClick={()=>openLightbox(i+4)} aria-label={'Enlarge '+img.alt}><Image src={img.src} alt={img.alt} width={390} height={844} className="w-full h-auto"/></button>)}</div></article></div>
       </section>
 
       {/* Category Prioritization */}
-      <section className="py-20 border-t border-white/06">
+      <section id="findings" className="py-20 border-t border-white/06">
         <div className="max-w-7xl mx-auto px-6">
           <div className="grid md:grid-cols-2 gap-16 items-start">
             <div>
@@ -302,7 +302,7 @@ export default function SJOTurismoCaseStudy() {
                 <div className="glass rounded-xl p-3 border mb-6" style={{ borderColor: `${highlight}30` }}>
                   <p className="text-sm font-semibold" style={{ color: highlight }}>85.8% ranked museums as their top category — the clear anchor for &quot;Descubrir.&quot;</p>
                 </div>
-                <p className="text-white/50 text-sm mb-8 leading-relaxed">120 participants rated each category 1–5. Results drove the navigation order within &quot;Descubrir.&quot;</p>
+                <p className="text-white/70 text-sm mb-8 leading-relaxed">120 participants rated each category 1–5. Results drove the navigation order within &quot;Descubrir.&quot;</p>
               </Reveal>
               <Reveal delay={0.1}>
                 <div className="space-y-3">
@@ -319,7 +319,7 @@ export default function SJOTurismoCaseStudy() {
                 <div className="glass rounded-xl p-3 border mb-6" style={{ borderColor: `${highlight}30` }}>
                   <p className="text-sm font-semibold" style={{ color: highlight }}>42% recognized the original fork icon — the highest score, so it was kept unchanged.</p>
                 </div>
-                <p className="text-white/50 text-sm mb-8 leading-relaxed">93 participants tested 5 icon options for the &quot;Rutas&quot; tab.</p>
+                <p className="text-white/70 text-sm mb-8 leading-relaxed">93 participants tested 5 icon options for the &quot;Rutas&quot; tab.</p>
               </Reveal>
               <Reveal delay={0.15}>
                 <div className="glass rounded-2xl p-6 border border-white/08 space-y-4">
@@ -341,19 +341,19 @@ export default function SJOTurismoCaseStudy() {
       </section>
 
       {/* II Semester Handoff */}
-      <section className="py-20 border-t border-white/06">
+      <section id="handoff" className="py-20 border-t border-white/06">
         <div className="max-w-7xl mx-auto px-6">
           <Reveal>
             <div className="flex items-center gap-3 mb-4"><span className="w-6 h-px" style={{ background: accent }} /><span className="text-xs font-semibold tracking-widest uppercase" style={{ color: accent }}>II Semester 2021 — Handoff & Development</span></div>
             <h2 className="font-display text-3xl md:text-4xl font-bold text-white mb-4">From design to development</h2>
-            <p className="text-white/50 text-sm max-w-2xl mb-12 leading-relaxed">The validated design was handed off to a computing team (Scrum Master: Alonso Obando) for SCRUM implementation.</p>
+            <p className="text-white/70 text-sm max-w-2xl mb-12 leading-relaxed">The validated design was handed off to a computing team (Scrum Master: Alonso Obando) for SCRUM implementation.</p>
           </Reveal>
           <div className="grid md:grid-cols-3 gap-6">
             {[{ phase: 'Stage 01', activities: ['Storyboard for onboarding flow', 'Requirements list with development team', 'Developer-ready asset preparation', 'Progress follow-up'] }, { phase: 'Stage 02', activities: ['Second APK version validation', 'UX review of implemented screens', 'Progress follow-up meetings'] }, { phase: 'Stage 03', activities: ['Correction iterations', 'Design system documentation for future designers', 'Progress follow-up', 'Official launch'] }].map((s, i) => (
               <Reveal key={s.phase} delay={i * 0.08}>
                 <div className="glass rounded-2xl p-6 border border-white/08">
                   <p className="text-xs font-semibold tracking-widest uppercase mb-1" style={{ color: accent }}>{s.phase}</p>
-                  <ul className="space-y-2 mt-3">{s.activities.map((a) => (<li key={a} className="flex items-start gap-2 text-sm text-white/55"><span className="w-1.5 h-1.5 rounded-full mt-1.5 shrink-0" style={{ background: accent }} />{a}</li>))}</ul>
+                  <ul className="space-y-2 mt-3">{s.activities.map((a) => (<li key={a} className="flex items-start gap-2 text-sm text-white/75"><span className="w-1.5 h-1.5 rounded-full mt-1.5 shrink-0" style={{ background: accent }} />{a}</li>))}</ul>
                 </div>
               </Reveal>
             ))}
@@ -362,7 +362,7 @@ export default function SJOTurismoCaseStudy() {
       </section>
 
       {/* Reflection */}
-      <section className="py-20 border-t border-white/06">
+      <details className="editorial-detail" id="reflection"><summary>Additional reflections</summary><section className="py-20 border-t border-white/06">
         <div className="max-w-7xl mx-auto px-6">
           <div className="grid md:grid-cols-2 gap-16 items-start">
             <Reveal>
@@ -379,48 +379,30 @@ export default function SJOTurismoCaseStudy() {
                 {[{ title: 'Quantified impact', desc: 'APK baseline made improvements measurable — not just perceived. Up to 58% task time reduction.' }, { title: 'Stakeholder navigation', desc: 'Legal constraints on private venues forced mid-project IA pivots. Institutional design requires flexibility.' }, { title: 'Data-driven decisions', desc: '120-person survey and 93-person icon test replaced assumptions with evidence.' }, { title: 'Design system as handoff doc', desc: 'Building with Atomic Design meant the system was its own documentation — no extra annotation needed.' }].map((item) => (
                   <div key={item.title} className="glass rounded-2xl p-5 border border-white/08 flex items-start gap-4">
                     <div className="w-2 h-2 rounded-full mt-1.5 shrink-0" style={{ background: highlight }} />
-                    <div><p className="font-semibold text-white text-sm mb-1">{item.title}</p><p className="text-xs text-white/50 leading-relaxed">{item.desc}</p></div>
+                    <div><p className="font-semibold text-white text-sm mb-1">{item.title}</p><p className="text-xs text-white/70 leading-relaxed">{item.desc}</p></div>
                   </div>
                 ))}
               </div>
             </Reveal>
           </div>
         </div>
-      </section>
+      </section></details>
 
       {/* Gallery */}
-      <section className="py-20 border-t border-white/06">
-        <div className="max-w-7xl mx-auto px-6">
-          <Reveal>
-            <div className="flex items-center gap-3 mb-4"><span className="w-6 h-px" style={{ background: accent }} /><span className="text-xs font-semibold tracking-widest uppercase" style={{ color: accent }}>Screens</span></div>
-            <h2 className="font-display text-3xl md:text-4xl font-bold text-white mb-10">All screens</h2>
-          </Reveal>
-          <Reveal delay={0.05}>
-            <div className="columns-2 md:columns-3 lg:columns-4" style={{ columnGap: '15px' }}>
-              {GALLERY_IMAGES.map((img, i) => (
-                <div key={img.src} style={{ marginBottom: '15px', breakInside: 'avoid', display: 'inline-block', width: '100%' }}>
-                  <motion.button onClick={() => openLightbox(i)} className="w-full block cursor-zoom-in group" whileHover={{ opacity: 0.85 }} transition={{ duration: 0.2 }}>
-                    <Image src={img.src} alt={img.alt} width={390} height={844} className="w-full h-auto" />
-                  </motion.button>
-                </div>
-              ))}
-            </div>
-          </Reveal>
-        </div>
-      </section>
+      
 
       {/* CTA */}
-      <section className="py-20 border-t border-white/08">
+      <section id="contact" className="py-20 border-t border-white/08">
         <div className="max-w-7xl mx-auto px-6">
           <Reveal>
             <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
-              <div><h2 className="font-display text-2xl md:text-3xl font-bold text-white mb-2">See the full design</h2><p className="text-white/50 text-sm">Interactive prototype live on Figma.</p></div>
+              <div><h2 className="font-display text-2xl md:text-3xl font-bold text-white mb-2">See the full design</h2><p className="text-white/70 text-sm">Interactive prototype live on Figma.</p></div>
               <div className="flex flex-wrap gap-3">
                 <motion.a href="https://www.figma.com/proto/uX1w83Lh1a3ssd1ozOlfRl/Mobile-App?node-id=176-639&p=f&t=UxjIlFdFkWiuCnqL-1&scaling=scale-down&content-scaling=fixed&page-id=2%3A4&starting-point-node-id=164%3A1450" target="_blank" rel="noopener noreferrer" whileHover={{ scale: 1.04 }} whileTap={{ scale: 0.97 }} className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white text-[#080808] text-sm font-medium hover:bg-white/90 transition-colors">
                   View Prototype
                   <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" /></svg>
                 </motion.a>
-                <Link href="/" className="inline-flex items-center gap-2 px-6 py-3 rounded-full glass text-sm text-white/60 hover:text-white transition-colors border border-white/08">Back to portfolio</Link>
+                <Link href="/#projects" className="inline-flex items-center gap-2 px-6 py-3 rounded-full glass text-sm text-white/60 hover:text-white transition-colors border border-white/08">Back to portfolio</Link>
               </div>
             </div>
           </Reveal>
@@ -435,7 +417,7 @@ export default function SJOTurismoCaseStudy() {
       <footer className="border-t border-white/[0.06] py-8 px-6">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           <p className="text-[13px] text-white/30 font-display tracking-wide">© 2026 JP Campos</p>
-          <Link href="/" className="text-[13px] text-white/30 hover:text-white/60 transition-colors">← Back to work</Link>
+          <Link href="/#projects" className="text-[13px] text-white/30 hover:text-white/60 transition-colors">← Back to work</Link>
         </div>
       </footer>
 

@@ -114,7 +114,7 @@ export default function CertificatesSection() {
           className="flex justify-center"
         >
           <a
-            href="https://www.linkedin.com/in/jos%C3%A9-pablo-campos-sequeira-b0a9b11bb/details/certifications/"
+            href="https://www.linkedin.com/in/jose-pablo-campos-sequeira-b0a9b11bb/details/certifications/"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 text-[13px] text-white/35 hover:text-white/70 transition-colors duration-300 border border-white/[0.07] px-5 py-2.5 rounded-full hover:border-white/20"

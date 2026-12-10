@@ -52,7 +52,7 @@ function PhaseStep({
         <h3 className="font-display font-bold text-white text-lg mb-3">{title}</h3>
         <ul className="space-y-2 mb-4">
           {activities.map((a, i) => (
-            <li key={i} className="flex items-start gap-2 text-sm text-white/55">
+            <li key={i} className="flex items-start gap-2 text-sm text-white/75">
               <span className="w-1.5 h-1.5 rounded-full mt-1.5 shrink-0" style={{ background: accent }} />
               {a}
             </li>
@@ -86,7 +86,7 @@ export default function FulzerCaseStudy() {
         className="fixed top-6 left-6 z-50"
       >
         <Link
-          href="/"
+          href="/#projects"
           className="inline-flex items-center gap-2 text-[13px] text-white/40 hover:text-white/80 transition-colors duration-300"
         >
           ← Back to work
@@ -94,7 +94,7 @@ export default function FulzerCaseStudy() {
       </motion.div>
 
       {/* Hero */}
-      <section ref={heroRef} className="relative min-h-screen flex items-end pt-20 md:pt-0 pb-20 overflow-hidden">
+      <section ref={heroRef} className="relative min-h-[60vh] flex items-end pt-24 pb-12 overflow-hidden">
         <div className="absolute inset-0 pointer-events-none" style={{ background: 'radial-gradient(ellipse at center, transparent 45%, rgba(8,8,8,0.7) 100%)' }} />
 
         <motion.div style={{ y: heroY }} className="relative max-w-7xl mx-auto px-6 w-full">
@@ -125,7 +125,7 @@ export default function FulzerCaseStudy() {
               <motion.p
                 initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, delay: 0.3 }}
-                className="text-white/50 text-lg mb-8 max-w-2xl"
+                className="text-white/70 text-lg mb-8 max-w-2xl"
               >
                 Graduation project in Industrial Design Engineering — an adaptive stainless steel
                 furniture system for food trucks in Costa Rica, co-developed with Fulzer to solve
@@ -138,7 +138,7 @@ export default function FulzerCaseStudy() {
                 className="flex flex-wrap gap-3 mb-10"
               >
                 {['Industrial Design', 'Ergonomics (RULA)', 'Modular System', 'User Research', 'Journey Mapping', 'Fulzer · CR'].map((tag) => (
-                  <span key={tag} className="px-3 py-1.5 rounded-full text-xs text-white/50 glass border border-white/08">
+                  <span key={tag} className="px-3 py-1.5 rounded-full text-xs text-white/70 glass border border-white/08">
                     {tag}
                   </span>
                 ))}
@@ -186,10 +186,10 @@ export default function FulzerCaseStudy() {
             </motion.div>
           </div>
         </motion.div>
-      </section>
+      </section><section id="case-summary" className="editorial-summary max-w-7xl mx-auto px-6 py-12"><p className="text-xs uppercase tracking-widest text-sky-300">Executive summary · Industrial Design · Physical product</p><h2 className="font-display text-3xl md:text-4xl font-bold mt-4 mb-8">Improve kitchen ergonomics within a fixed footprint</h2><div className="grid md:grid-cols-3 gap-6"><article className="border-t border-white/20 pt-4"><h3 className="text-sm font-semibold text-sky-300 mb-3">Challenge</h3><p className="text-white/85 leading-relaxed">Food truck workers faced constrained movement and improvised workstations.</p></article><article className="border-t border-white/20 pt-4"><h3 className="text-sm font-semibold text-sky-300 mb-3">Design response</h3><p className="text-white/85 leading-relaxed">Adjustable modular stainless-steel furniture, sliding doors and simple mechanisms addressed ergonomic and manufacturing constraints.</p></article><article className="border-t border-white/20 pt-4"><h3 className="text-sm font-semibold text-sky-300 mb-3">Evidence & status</h3><p className="text-white/85 leading-relaxed">Design proposal supported by ergonomic analysis; production impact not established here.</p></article></div></section>
 
       {/* Context */}
-      <section className="py-24">
+      <details id="context" className="editorial-detail"><summary>Project context and constraints</summary><section  className="py-24">
         <div className="max-w-7xl mx-auto px-6">
           <div className="grid md:grid-cols-2 gap-16 items-start">
             <Reveal>
@@ -230,10 +230,10 @@ export default function FulzerCaseStudy() {
             </div>
           </Reveal>
         </div>
-      </section>
+      </section></details>
 
       {/* Impact */}
-      <section className="py-20 border-t border-white/06">
+      <section id="impact" className="py-20 border-t border-white/06">
         <div className="max-w-7xl mx-auto px-6">
           <Reveal>
             <div className="flex items-center gap-3 mb-4">
@@ -260,7 +260,7 @@ export default function FulzerCaseStudy() {
                     <p className="text-xs text-white/40 mt-1">After (target aisle)</p>
                   </div>
                 </div>
-                <p className="text-sm text-white/50 leading-relaxed">
+                <p className="text-sm text-white/70 leading-relaxed">
                   Nearly doubled circulation — worker collisions eliminated, flow restored during peak service.
                 </p>
               </div>
@@ -282,7 +282,7 @@ export default function FulzerCaseStudy() {
                     <p className="text-xs text-white/40 mt-1">Risk eliminated</p>
                   </div>
                 </div>
-                <p className="text-sm text-white/50 leading-relaxed">
+                <p className="text-sm text-white/70 leading-relaxed">
                   Postural risk eliminated in all tested task configurations.
                 </p>
               </div>
@@ -299,7 +299,7 @@ export default function FulzerCaseStudy() {
               ].map((item) => (
                 <div key={item.label} className="glass rounded-2xl p-4 border border-white/08 text-center">
                   <p className="font-display font-bold text-3xl mb-1" style={{ color: item.color }}>{item.value}</p>
-                  <p className="text-xs text-white/50">{item.label}</p>
+                  <p className="text-xs text-white/70">{item.label}</p>
                 </div>
               ))}
             </div>
@@ -324,7 +324,7 @@ export default function FulzerCaseStudy() {
       </section>
 
       {/* Problems */}
-      <section className="py-20 border-t border-white/06">
+      <section id="findings" className="py-20 border-t border-white/06">
         <div className="max-w-7xl mx-auto px-6">
           <Reveal>
             <div className="flex items-center gap-3 mb-4">
@@ -375,7 +375,7 @@ export default function FulzerCaseStudy() {
                     </span>
                   </div>
                   <h3 className="font-semibold text-white text-sm mb-2">{item.title}</h3>
-                  <p className="text-xs text-white/50 leading-relaxed">{item.desc}</p>
+                  <p className="text-xs text-white/70 leading-relaxed">{item.desc}</p>
                 </div>
               </Reveal>
             ))}
@@ -400,7 +400,7 @@ export default function FulzerCaseStudy() {
       </section>
 
       {/* Methodology */}
-      <section className="py-20 border-t border-white/06">
+      <details className="editorial-detail" id="method"><summary>Research and process details</summary><section className="py-20 border-t border-white/06">
         <div className="max-w-7xl mx-auto px-6">
           <Reveal>
             <div className="flex items-center gap-3 mb-4">
@@ -487,10 +487,10 @@ export default function FulzerCaseStudy() {
             </Reveal>
           </div>
         </div>
-      </section>
+      </section></details>
 
       {/* Solution */}
-      <section className="py-20 border-t border-white/06">
+      <section id="solution" className="py-20 border-t border-white/06">
         <div className="max-w-7xl mx-auto px-6">
           <Reveal>
             <div className="flex items-center gap-3 mb-4">
@@ -546,27 +546,27 @@ export default function FulzerCaseStudy() {
                   </div>
                   <div>
                     <h3 className="font-semibold text-white text-sm mb-1.5">{item.title}</h3>
-                    <p className="text-xs text-white/50 leading-relaxed">{item.desc}</p>
+                    <p className="text-xs text-white/70 leading-relaxed">{item.desc}</p>
                   </div>
                 </div>
               </Reveal>
             ))}
           </div>
           <Reveal delay={0.15}>
-            <div className="grid md:grid-cols-2 gap-4 mt-8">
+            <div className="story-visual"><div className="story-copy"><h3>Designed for manufacture and daily use</h3><p>The technical drawing and furniture render connect the adjustable mechanism, modular assembly and sanitary surfaces to the physical proposal.</p></div><div className="story-media">
               <div className="bg-white rounded-2xl p-6 overflow-hidden">
                 <Image src="/fulzer-media-files/graphic-4.svg" alt="Fulzer technical drawing" width={1200} height={900} className="w-full h-auto" />
               </div>
               <div className="overflow-hidden">
                 <Image src="/fulzer-media-files/mockup-4.png" alt="Fulzer furniture prototype" width={1200} height={900} className="w-full h-auto" />
               </div>
-            </div>
+            </div></div>
           </Reveal>
         </div>
       </section>
 
       {/* Design Decisions */}
-      <section className="py-20 border-t border-white/06">
+      <div id="alternatives" className="editorial-decision"><section className="py-20 border-t border-white/06">
         <div className="max-w-7xl mx-auto px-6">
           <div className="grid md:grid-cols-2 gap-16 items-start">
             <Reveal>
@@ -607,7 +607,7 @@ export default function FulzerCaseStudy() {
                 <div className="glass rounded-2xl p-6 border border-white/08">
                   <p className="text-xs font-semibold tracking-widest uppercase text-white/30 mb-3">Design Concept</p>
                   <p className="font-display font-bold text-white text-2xl mb-2">Adaptive Minimalism</p>
-                  <p className="text-sm text-white/55 leading-relaxed">
+                  <p className="text-sm text-white/75 leading-relaxed">
                     Functional, compact, visually clean — responds to multiple operational contexts without modification. Simplicity is a technical and sanitary requirement.
                   </p>
                 </div>
@@ -634,10 +634,10 @@ export default function FulzerCaseStudy() {
             </Reveal>
           </div>
         </div>
-      </section>
+      </section></div>
 
       {/* Learnings */}
-      <section className="py-20 border-t border-white/06">
+      <details className="editorial-detail" id="reflection"><summary>Additional reflections</summary><section className="py-20 border-t border-white/06">
         <div className="max-w-7xl mx-auto px-6">
           <Reveal>
             <div className="flex items-center gap-3 mb-4">
@@ -647,7 +647,7 @@ export default function FulzerCaseStudy() {
             <h2 className="font-display text-3xl md:text-4xl font-bold text-white mb-4">
               What this project taught me
             </h2>
-            <p className="text-white/50 leading-relaxed max-w-2xl mb-12">
+            <p className="text-white/70 leading-relaxed max-w-2xl mb-12">
               Applying UX methods to a physical product — with real manufacturing constraints — forced a level of rigor that purely digital projects rarely demand.
             </p>
           </Reveal>
@@ -677,16 +677,16 @@ export default function FulzerCaseStudy() {
                     <span className="w-1.5 h-1.5 rounded-full mt-2 shrink-0" style={{ background: highlight }} />
                     <h3 className="font-semibold text-white text-sm leading-snug">{item.title}</h3>
                   </div>
-                  <p className="text-xs text-white/55 leading-relaxed pl-4">{item.body}</p>
+                  <p className="text-xs text-white/75 leading-relaxed pl-4">{item.body}</p>
                 </div>
               </Reveal>
             ))}
           </div>
         </div>
-      </section>
+      </section></details>
 
       {/* CTA */}
-      <section className="py-20 border-t border-white/08">
+      <section id="contact" className="py-20 border-t border-white/08">
         <div className="max-w-7xl mx-auto px-6">
           <Reveal>
             <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
@@ -694,7 +694,7 @@ export default function FulzerCaseStudy() {
                 <h2 className="font-display text-2xl md:text-3xl font-bold text-white mb-2">
                   See the full project
                 </h2>
-                <p className="text-white/50 text-sm">
+                <p className="text-white/70 text-sm">
                   Technical drawings, 3D renders, and full research documentation available upon request.
                 </p>
               </div>
@@ -708,7 +708,7 @@ export default function FulzerCaseStudy() {
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
                   </svg>
                 </Link>
-                <Link href="/" className="inline-flex items-center gap-2 px-6 py-3 rounded-full glass text-sm text-white/60 hover:text-white transition-colors border border-white/08">
+                <Link href="/#projects" className="inline-flex items-center gap-2 px-6 py-3 rounded-full glass text-sm text-white/60 hover:text-white transition-colors border border-white/08">
                   Back to portfolio
                 </Link>
               </div>
@@ -726,7 +726,7 @@ export default function FulzerCaseStudy() {
       <footer className="border-t border-white/[0.06] py-8 px-6">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           <p className="text-[13px] text-white/30 font-display tracking-wide">© 2026 JP Campos</p>
-          <Link href="/" className="text-[13px] text-white/30 hover:text-white/60 transition-colors">← Back to work</Link>
+          <Link href="/#projects" className="text-[13px] text-white/30 hover:text-white/60 transition-colors">← Back to work</Link>
         </div>
       </footer>
     </div>
